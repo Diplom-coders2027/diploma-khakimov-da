@@ -7,7 +7,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/3/3d/93R_Rank_1.png/100px-93R_Rank_1.png.webp",
       "description": "Burst-fire machine pistol",
       "type": "Handgun",
-      "unlock": 500,
       "stats": {
         "body": 24,
         "head": "36 (1.5×)",
@@ -27,7 +26,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/e/e0/ARN-220_Rank_1.png/100px-ARN-220_Rank_1.png.webp",
       "description": "A tactical assault rifle with coupled mags for quick swaps in the heat of combat.",
       "type": "Assault Rifle",
-      "unlock": 500,
       "stats": {
         "body": 17,
         "head": "25.5 (1.5×)",
@@ -47,7 +45,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/8/86/Dagger_Rank_1.png/100px-Dagger_Rank_1.png.webp",
       "description": "Close-range melee weapon for fast single strikes. Use the secondary backstab attack to deal high damage when hitting an enemy from behind.",
       "type": "Melee",
-      "unlock": 500,
       "stats": {
         "environmental": 33,
         "primary_attack": "Precise - 70 Glancing blow - 49",
@@ -63,7 +60,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/e/e2/LH1_Rank_1.png/100px-LH1_Rank_1.png.webp",
       "description": "Semi-automatic battle rifle.",
       "type": "Marksman Rifle",
-      "unlock": 500,
       "stats": {
         "body": 44,
         "head": "88 (2.0×)",
@@ -103,7 +99,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/3/3c/M26_Matter_Rank_1.png/100px-M26_Matter_Rank_1.png.webp",
       "description": "A light and compact pump-action shotgun that uses box magazines.",
       "type": "Shotgun",
-      "unlock": 500,
       "stats": {
         "body": "11×11 (Max - 121)",
         "environmental": "9×11 (Max - 99)",
@@ -122,7 +117,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/7/7f/Recurve_Bow_Rank_1.png/100px-Recurve_Bow_Rank_1.png.webp",
       "description": "Shoots arrows in a curved arc; the arrows' effective range and damage will increase the further back the bowstring is drawn",
       "type": "Marksman Rifle",
-      "unlock": 500,
       "stats": {
         "body": 60,
         "head": "90 (1.5×)",
@@ -141,7 +135,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/a/a2/SH1900_Rank_1.png/100px-SH1900_Rank_1.png.webp",
       "description": "Double-barrel shotgun with a wide spread",
       "type": "Shotgun",
-      "unlock": 500,
       "stats": {
         "body": "12×15 (Max - 180)",
         "environmental": "6×15",
@@ -160,7 +153,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/0/0f/SR-84_Rank_1.png/100px-SR-84_Rank_1.png.webp",
       "description": "Bolt-action sniper rifle",
       "type": "Marksman Rifle",
-      "unlock": "Free",
       "stats": {
         "body": 118,
         "head": 236,
@@ -180,7 +172,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/c/cf/Sword_Rank_1.png/100px-Sword_Rank_1.png.webp",
       "description": "Melee weapon built for precise attacks and high damage. Can perform a secondary lunge attack to quickly close distance and strike targets.",
       "type": "Melee",
-      "unlock": "Free",
       "stats": {
         "environmental": 33,
         "primary_attack": "Precise - 110 Glancing blow - 71.5",
@@ -196,7 +187,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/a/ab/Throwing_Knives_Rank_1.png/100px-Throwing_Knives_Rank_1.png.webp",
       "description": "A set of silent projectiles that can be thrown in short bursts; can also be thrown in pairs",
       "type": "Miscellaneous",
-      "unlock": "Assassin",
       "stats": {
         "body": 60,
         "head": 90,
@@ -214,7 +204,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/7/7f/V9S_Rank_1.png/100px-V9S_Rank_1.png.webp",
       "description": "Semi-automatic pistol",
       "type": "Handgun",
-      "unlock": "Free",
       "stats": {
         "body": 38,
         "head": 57,
@@ -234,7 +223,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/f/f0/XP-54_Rank_1.png/100px-XP-54_Rank_1.png.webp",
       "description": "Tactical submachine gun",
       "type": "SMG",
-      "unlock": "Free",
       "stats": {
         "body": 16,
         "head": 24,
@@ -255,7 +243,6 @@
       "link": "https://www.thefinals.wiki/wiki/Breach_Charge",
       "image": "https://www.thefinals.wiki/w/images/thumb/f/fc/Breach_Charge_Rank_1.png/100px-Breach_Charge_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Assassin",
       "stats": {
         "cooldown": "20s",
         "ammo": 3,
@@ -272,7 +259,6 @@
       "link": "https://www.thefinals.wiki/wiki/Gateway",
       "image": "https://www.thefinals.wiki/w/images/thumb/c/c4/Gateway_Rank_1.png/100px-Gateway_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": 500,
       "stats": {
         "cooldown": "50s",
         "ammo": 2,
@@ -298,7 +284,6 @@
       "link": "https://www.thefinals.wiki/wiki/Gravity_Vortex",
       "image": "https://www.thefinals.wiki/w/images/thumb/d/d6/Gravity_Vortex_Rank_1.png/100px-Gravity_Vortex_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": 500,
       "stats": {
         "cooldown": "20s",
         "ammo": 1,
@@ -311,7 +296,6 @@
       "link": "https://www.thefinals.wiki/wiki/Infuser",
       "image": "https://www.thefinals.wiki/w/images/thumb/a/ad/HPlus_Infuser_Rank_1.png/100px-HPlus_Infuser_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": 500,
       "stats": {
         "cooldown": "Starts recharging - 10s Fully recharged - 14s",
         "ammo": 30,
@@ -325,7 +309,6 @@
       "link": "https://www.thefinals.wiki/wiki/Mimic_Device",
       "image": "https://www.thefinals.wiki/w/images/thumb/7/7e/Mimic_Device_Rank_1.png/100px-Mimic_Device_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Infiltrator",
       "stats": {
         "cooldown": "3s",
         "max_range": "6.5m"
@@ -336,7 +319,6 @@
       "link": "https://www.thefinals.wiki/wiki/Nullifier",
       "image": "https://www.thefinals.wiki/w/images/thumb/9/96/Nullifier_Rank_1.png/100px-Nullifier_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Duelist",
       "stats": {
         "cooldown": "18s Reload - 1.9s",
         "ammo": 1,
@@ -349,7 +331,6 @@
       "link": "https://www.thefinals.wiki/wiki/Thermal_Bore",
       "image": "https://www.thefinals.wiki/w/images/thumb/d/dd/Thermal_Bore_Rank_1.png/100px-Thermal_Bore_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Scout",
       "stats": {
         "cooldown": "25s Reload - 2.6s",
         "ammo": 2,
@@ -363,7 +344,6 @@
       "link": "https://www.thefinals.wiki/wiki/Tracking_Dart",
       "image": "https://www.thefinals.wiki/w/images/thumb/c/c9/Tracking_Dart_Rank_1.png/100px-Tracking_Dart_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": 500,
       "stats": {
         "cooldown": "12s Reload - 2.1s",
         "ammo": 4,
@@ -378,7 +358,6 @@
       "link": "https://www.thefinals.wiki/wiki/Translocator",
       "image": "https://www.thefinals.wiki/w/images/thumb/0/01/Translocator_Rank_1.png/100px-Translocator_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Infiltrator",
       "stats": {
         "cooldown": "25s",
         "ammo": 1,
@@ -390,7 +369,6 @@
       "link": "https://www.thefinals.wiki/wiki/Vanishing_Bomb",
       "image": "https://www.thefinals.wiki/w/images/thumb/5/54/Vanishing_Bomb_Rank_1.png/100px-Vanishing_Bomb_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Assassin",
       "stats": {
         "cooldown": "30s",
         "ammo": 1,
@@ -403,7 +381,6 @@
       "link": "https://www.thefinals.wiki/wiki/Sonar_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/c/ca/Sonar_Grenade_Rank_1.png/100px-Sonar_Grenade_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Scout",
       "stats": {
         "cooldown": "34s",
         "ammo": 2,
@@ -417,7 +394,6 @@
       "link": "https://www.thefinals.wiki/wiki/Flashbang",
       "image": "https://www.thefinals.wiki/w/images/thumb/6/6e/Flashbang_Rank_1.png/100px-Flashbang_Rank_1.png.webp",
       "type": "Offensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "18s",
         "ammo": 2,
@@ -429,7 +405,6 @@
       "link": "https://www.thefinals.wiki/wiki/Frag_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/7/78/Frag_Grenade_Rank_1.png/100px-Frag_Grenade_Rank_1.png.webp",
       "type": "Offensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "20s",
         "ammo": 1,
@@ -443,7 +418,6 @@
       "link": "https://www.thefinals.wiki/wiki/Gas_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/a/a4/Gas_Grenade_Rank_1.png/100px-Gas_Grenade_Rank_1.png.webp",
       "type": "Offensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "20s",
         "ammo": 2,
@@ -458,7 +432,6 @@
       "link": "https://www.thefinals.wiki/wiki/Goo_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/9/93/Goo_Grenade_Rank_1.png/100px-Goo_Grenade_Rank_1.png.webp",
       "type": "Defensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "30s",
         "ammo": 2,
@@ -470,7 +443,6 @@
       "link": "https://www.thefinals.wiki/wiki/Pyro_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/d/dc/Pyro_Grenade_Rank_1.png/100px-Pyro_Grenade_Rank_1.png.webp",
       "type": "Offensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "24s",
         "ammo": 1,
@@ -483,7 +455,6 @@
       "link": "https://www.thefinals.wiki/wiki/Smoke_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/e/ee/Smoke_Grenade_Rank_1.png/100px-Smoke_Grenade_Rank_1.png.webp",
       "type": "Defensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "50s",
         "ammo": 2,
@@ -498,7 +469,6 @@
       "link": "https://www.thefinals.wiki/wiki/Cloaking_Device",
       "image": "https://www.thefinals.wiki/w/images/thumb/b/b0/Cloaking_Device_Rank_1.png/100px-Cloaking_Device_Rank_1.png.webp",
       "type": "Specialization",
-      "unlock": "Assassin",
       "stats": {
         "cooldown": "Energy-Based",
         "duration": "Min - 11s Max - 29s",
@@ -521,7 +491,6 @@
       "link": "https://www.thefinals.wiki/wiki/Grappling_Hook",
       "image": "https://www.thefinals.wiki/w/images/thumb/b/b4/Grappling_Hook_Rank_1.png/100px-Grappling_Hook_Rank_1.png.webp",
       "type": "Specialization",
-      "unlock": "Free",
       "stats": {
         "cooldown": "Minimum 4s Maximum 7.5s",
         "ammo": 1,
