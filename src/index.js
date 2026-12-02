@@ -12,14 +12,50 @@ app.get('/', (req,res) => {
     res.render('index')
 })
 
+function collectItems(classes) {
+  const all = [];
+  for (const cls of classes) {
+    for (const value of Object.values(cls)) {
+      if (Array.isArray(value)) {
+        all.push(...value.filter(item => item && item.name));
+      }
+    }
+  }
+  return all;
+}
+
+app.get('/loadout/:item', async (req, res, next) => {
+     try {
+      const slug = req.params.item;                 // '/sonar-grenade' → 'sonar-grenade'
+
+      const { light, medium, heavy } = await loadMany(['light', 'medium', 'heavy']);
+      const all = collectItems([light, medium, heavy]);
+
+      const found = all.find(g => slugify(g.name) === slug);
+
+      console.log('из адреса:', slug);
+      console.log('из данных:', all.map(g => slugify(g.name))); 
+
+      if (!found) return res.status(404).send('Предмет не найден');
+
+      res.render('itempageinfo', { name: found.name, stats: found.stats });
+  } catch (err) {
+    next(err);
+  }
+})
+
+
 const slugify = (str) =>
   str
     .toLowerCase()
     .replace(/['’]/g, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
-
+    
 app.locals.slugify = slugify
+
+const prettify = (key) => key.replace(/[_-]+/g, ' ');
+app.locals.prettify = prettify
 
 const cache = new Map();
 async function loadJson(name) {

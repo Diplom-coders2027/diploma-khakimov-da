@@ -17,7 +17,7 @@
     <ul class="class_weapons">
         <% light.weapons.forEach(w => { %>
             <li class="weapon">
-                <a href="/<%= slugify(w.name)%>">
+                <a href="loadout/<%= slugify(w.name)%>">
                     <img src="<%= w.image %>" alt="<%= w.name%>">
                     <span class="weapon_name"><%= w.name %></span>
                 </a>
@@ -29,7 +29,7 @@
     <ul class="class_weapons">
         <% heavy.weapons.forEach(w => { %>
             <li class="weapon">
-                <a href="/<%= slugify(w.name)%>">
+                <a href="loadout/<%= slugify(w.name)%>">
                     <img src="<%= w.image %>" alt="<%=w.name%>">
                     <span class="weapon_name"><%= w.name %></span>
                 </a>
@@ -41,7 +41,7 @@
     <ul class="class_weapons">
         <% medium.weapons.forEach(w => { %>
             <li class="weapon">
-                <a href="/<%= slugify(w.name) %>">
+                <a href="loadout/<%= slugify(w.name) %>">
                     <img src="<%= w.image %>" alt="<%=w.name%>">
                     <span class="weapon_name"><%= w.name %></span>
                 </a>

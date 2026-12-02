@@ -9,6 +9,7 @@
   --weapon-name-size:25px;
   --main-title-size:100px;
   --class-label-size: 50px;
+  --slot-size: 140px;
 }
 
 body {
@@ -190,7 +191,6 @@ nav a:hover,
 }
 
 .build {
-  --slot-size: 140px;
   display: grid;
   grid-template-columns: auto auto auto;   /* класс | основные | резерв */
   align-items: start;                   /* чтобы блоки не растягивались по высоте */
@@ -258,6 +258,7 @@ nav a:hover,
     --weapon-name-size: 22px;
     --main-title-size: 85px;
     --class-label-size: 43px;
+    --slot-size: 120px;
   }
 }
 
@@ -274,6 +275,7 @@ nav a:hover,
     --weapon-name-size: 19px;
     --main-title-size: 70px;
     --class-label-size: 36px;
+    --slot-size: 107px;
   }
 }
 
