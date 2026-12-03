@@ -10,6 +10,16 @@
   --main-title-size:100px;
   --class-label-size: 50px;
   --slot-size: 140px;
+  --item-info-font-size:25px;
+  --item-label-size:40px;
+}
+
+html {
+  min-height: 100%;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
 body {
@@ -19,6 +29,7 @@ body {
   font-weight: bold;
   font-family: "Saira Extra Condensed", "Nunito", "Saira", system-ui, -apple-system, sans-serif;
 }
+
 
 button{
   font-family: inherit;
@@ -239,11 +250,50 @@ nav a:hover,
   cursor: not-allowed;
 }
 
-/* картинка внутри выбранного слота */
+
 .slot img {
   width: 100%;
   height: 100%;
-  object-fit: contain;          /* иконка целиком, без обрезки */
+  object-fit: contain;         
+}
+
+.item_page {
+  max-width: 700px;       
+  padding: 40px 20px;    
+}
+
+.itemlabel {
+  display: grid;
+  margin: 0 0 0 0px;
+  font-size: var(--item-label-size);      
+  text-transform: uppercase;
+  justify-content: center;
+}
+
+.block_info {
+  list-style: none;      
+  margin: 0;
+  padding: 0;            
+  display: flex;
+  flex-direction: column;
+  gap: 8px;             
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--item-info-font-size);   
+  padding: 10px 16px;               
+  background: rgba(0, 0, 0, 0.08); 
+  border-radius: 8px;
+}
+
+.stat_name {
+  text-transform: capitalize;   
+}
+
+.stat_value {
+  font-weight: bold;
 }
 
 /* ноутбуки ~1600px */

@@ -33,9 +33,6 @@ app.get('/loadout/:item', async (req, res, next) => {
 
       const found = all.find(g => slugify(g.name) === slug);
 
-      console.log('из адреса:', slug);
-      console.log('из данных:', all.map(g => slugify(g.name))); 
-
       if (!found) return res.status(404).send('Предмет не найден');
 
       res.render('itempageinfo', { name: found.name, stats: found.stats });

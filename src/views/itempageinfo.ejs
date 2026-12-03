@@ -10,13 +10,18 @@
     <script src="/js/script.js" defer></script>
     <title>Document</title>
 </head>
-<body>
+<body class="infopage">
     <%- include('blocks/header') -%>
-    <h1><%= name %></h1>
-    <ul>
-        <% Object.entries(stats).forEach(([key, value]) => { %>
-            <li><%= prettify(key) %>: <%= value %></li>
-        <% }) %>
-    </ul>
+    <main class="item_page">
+        <h1 class="itemlabel"><%= name %></h1>
+        <ul class="block_info">
+            <% Object.entries(stats).forEach(([key, value]) => { %>
+                <li class="item">
+                    <span class="stat_name"><%= prettify(key)%></span>
+                    <span class="stat_value"><%= value %></span>
+                </li>
+            <% }) %>
+        </ul>
+    </main>
 </body>
 </html>
