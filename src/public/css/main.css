@@ -309,6 +309,8 @@ nav a:hover,
     --main-title-size: 85px;
     --class-label-size: 43px;
     --slot-size: 120px;
+    --item-info-font-size: 22px;
+    --item-label-size: 34px;
   }
 }
 
@@ -326,10 +328,11 @@ nav a:hover,
     --main-title-size: 70px;
     --class-label-size: 36px;
     --slot-size: 107px;
+    --item-info-font-size: 19px;
+    --item-label-size: 30px;
   }
 }
 
-/* планшеты в альбомной ориентации ~1100px */
 @media (max-width: 1100px) {
   :root {
     --header-pad-x: 24px;
@@ -341,6 +344,8 @@ nav a:hover,
     --weapon-name-size: 17px;
     --main-title-size: 58px;
     --class-label-size: 30px;
+    --item-info-font-size: 17px;
+    --item-label-size: 26px;
   }
 }
 
@@ -357,5 +362,7 @@ nav a:hover,
     --weapon-name-size: 15px;
     --main-title-size: 48px;
     --class-label-size: 26px;
+    --item-info-font-size: 15px;
+    --item-label-size: 22px;
   }
 }

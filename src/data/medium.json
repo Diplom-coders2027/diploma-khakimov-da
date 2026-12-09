@@ -18,7 +18,11 @@
         "magazine": 34,
         "empty_reload": "2.35s",
         "tactical_reload": "2.35s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "CB-01 Repeater",
@@ -37,7 +41,11 @@
         "magazine": 8,
         "empty_reload": "4.95s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Cerberus 12GA",
@@ -55,7 +63,12 @@
         "magazine": 3,
         "empty_reload": "2.85s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range",
+        "fire"
+      ]
     },
     {
       "name": "Chimera-XB",
@@ -74,7 +87,11 @@
         "magazine": 15,
         "empty_reload": "2.15s",
         "tactical_reload": "2.15s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "CL-40",
@@ -90,7 +107,12 @@
         "empty_reload": "4.75s",
         "tactical_reload": "Segmented",
         "radius": "Inner - 0.5m Outer - 3m"
-      }
+      },
+      "tags": [
+        "area_damage",
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Dual Blades",
@@ -104,7 +126,12 @@
         "alt_attack": "Deflect",
         "lunge_distance": "5m",
         "precision_zone": "12°"
-      }
+      },
+      "tags": [
+        "melee",
+        "burst_damage",
+        "defense"
+      ]
     },
     {
       "name": "FAMAS",
@@ -123,7 +150,11 @@
         "magazine": 27,
         "empty_reload": "2.40s",
         "tactical_reload": "2.15s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "FCAR",
@@ -142,7 +173,11 @@
         "magazine": 25,
         "empty_reload": "2.10s",
         "tactical_reload": "2.10s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Model 1887",
@@ -160,7 +195,12 @@
         "magazine": 7,
         "empty_reload": "4.4s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range",
+        "mid_range"
+      ]
     },
     {
       "name": "P90",
@@ -179,7 +219,11 @@
         "magazine": 50,
         "empty_reload": 2.6,
         "tactical_reload": 2.35
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "close_range"
+      ]
     },
     {
       "name": "Pike-556",
@@ -198,7 +242,12 @@
         "magazine": 12,
         "empty_reload": "3.25s",
         "tactical_reload": "2.10s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range",
+        "long_range"
+      ]
     },
     {
       "name": "R .357",
@@ -217,7 +266,11 @@
         "magazine": 6,
         "empty_reload": "2.50s",
         "tactical_reload": "2.20s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Riot Shield",
@@ -231,7 +284,12 @@
         "alt_attack": "Blocking Shield Bash - 50",
         "lunge_distance": "5m",
         "precision_zone": "10°"
-      }
+      },
+      "tags": [
+        "defense",
+        "cover",
+        "melee"
+      ]
     }
   ],
   "gadgets": [
@@ -244,7 +302,11 @@
         "cooldown": "Destroyed - 30s Picked up manually - 5s Picked up remotely - 15s",
         "health": 175,
         "radius": "3m"
-      }
+      },
+      "tags": [
+        "defense",
+        "area_denial"
+      ]
     },
     {
       "name": "Breach Drill",
@@ -255,7 +317,12 @@
         "cooldown": "15s",
         "ammo": 1,
         "environment_dmg": "Over 2000"
-      }
+      },
+      "tags": [
+        "breach",
+        "area_damage",
+        "control"
+      ]
     },
     {
       "name": "Data Reshaper",
@@ -266,7 +333,11 @@
         "cooldown": "26s",
         "ammo": 2,
         "max_range": "21m"
-      }
+      },
+      "tags": [
+        "defense",
+        "anti_gadget"
+      ]
     },
     {
       "name": "Defibrillator",
@@ -279,7 +350,10 @@
         "damage": 50,
         "duration": "Revive Sickness - 5s",
         "healing": "50% HP on Revive"
-      }
+      },
+      "tags": [
+        "revive"
+      ]
     },
     {
       "name": "Gas Mine",
@@ -294,7 +368,11 @@
         "max_deployed": 2,
         "health": 25,
         "duration": "Gas - 10s"
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Glitch Trap",
@@ -308,7 +386,11 @@
         "max_deployed": 2,
         "health": 25,
         "max_range": "5m"
-      }
+      },
+      "tags": [
+        "control",
+        "area_denial"
+      ]
     },
     {
       "name": "Hover Pad",
@@ -320,7 +402,11 @@
         "ammo": 1,
         "max_deployed": 1,
         "health": 425
-      }
+      },
+      "tags": [
+        "vertical",
+        "positioning"
+      ]
     },
     {
       "name": "Jump Pad",
@@ -332,7 +418,11 @@
         "ammo": 1,
         "max_deployed": 1,
         "health": 250
-      }
+      },
+      "tags": [
+        "mobility",
+        "vertical"
+      ]
     },
     {
       "name": "Zipline",
@@ -344,7 +434,11 @@
         "ammo": 1,
         "max_deployed": 1,
         "health": "100 (Environmental)"
-      }
+      },
+      "tags": [
+        "mobility",
+        "vertical"
+      ]
     },
     {
       "name": "Sonar Grenade",
@@ -357,7 +451,10 @@
         "health": 25,
         "duration": "5.25s",
         "radius": "12m"
-      }
+      },
+      "tags": [
+        "info"
+      ]
     },
     {
       "name": "Proximity Sensor",
@@ -370,7 +467,11 @@
         "max_deployed": 2,
         "health": 25,
         "radius": "11m"
-      }
+      },
+      "tags": [
+        "info",
+        "defense"
+      ]
     },
     {
       "name": "Explosive Mine",
@@ -386,7 +487,12 @@
         "priming_time": "1.6s",
         "max_deployed": 2,
         "health": 25
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage",
+        "burst_damage"
+      ]
     },
     {
       "name": "Flashbang",
@@ -397,7 +503,10 @@
         "cooldown": "18s",
         "ammo": 2,
         "duration": "Minimum 2s Maximum 5s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     },
     {
       "name": "Frag Grenade",
@@ -410,7 +519,11 @@
         "damage": 165,
         "environment_dmg": 900,
         "damage_radius": "Inner - 2.75m Outer - 5.5m"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "area_damage"
+      ]
     },
     {
       "name": "Gas Grenade",
@@ -424,7 +537,11 @@
         "priming_time": "0.5s",
         "duration": "8s",
         "radius": "4.5m"
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Goo Grenade",
@@ -435,7 +552,12 @@
         "cooldown": "30s",
         "ammo": 2,
         "health": "240 per Goo blob"
-      }
+      },
+      "tags": [
+        "control",
+        "cover",
+        "positioning"
+      ]
     },
     {
       "name": "Pyro Grenade",
@@ -447,7 +569,12 @@
         "ammo": 1,
         "damage": "Explosion - 40 Flame - 20/s Burn - 15.75/s",
         "duration": "12s"
-      }
+      },
+      "tags": [
+        "fire",
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Smoke Grenade",
@@ -459,7 +586,10 @@
         "ammo": 2,
         "duration": "13s",
         "radius": "4.5m"
-      }
+      },
+      "tags": [
+        "cover"
+      ]
     }
   ],
   "specializations": [
@@ -472,7 +602,11 @@
         "cooldown": "15s",
         "ammo": 3,
         "duration": "15s"
-      }
+      },
+      "tags": [
+        "breach",
+        "mobility"
+      ]
     },
     {
       "name": "Guardian Turret",
@@ -485,7 +619,12 @@
         "health": 300,
         "max_range": "20m",
         "rpm": 400
-      }
+      },
+      "tags": [
+        "defense",
+        "area_denial",
+        "sustained_damage"
+      ]
     },
     {
       "name": "Healing Beam",
@@ -498,7 +637,10 @@
         "max_range": "10m 13m while healing",
         "duration": "5.5s",
         "healing": "50 per second"
-      }
+      },
+      "tags": [
+        "healing"
+      ]
     },
     {
       "name": "Shockwave",
@@ -509,7 +651,11 @@
         "cooldown": "15s",
         "ammo": 2,
         "duration": "Glitch - 1s"
-      }
+      },
+      "tags": [
+        "control",
+        "close_range"
+      ]
     }
   ]
 }

@@ -18,7 +18,11 @@
         "magazine": 27,
         "empty_reload": "1.75s",
         "tactical_reload": "1.45s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "ARN-220",
@@ -37,7 +41,11 @@
         "magazine": "30×2",
         "empty_reload": "Full reload - 2.7s Magazine swap - 0.66s",
         "tactical_reload": "2.45s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Dagger",
@@ -52,7 +60,12 @@
         "lunge_distance": "5m",
         "precision_zone": "9°",
         "environmental_alt_fire": 33
-      }
+      },
+      "tags": [
+        "melee",
+        "burst_damage",
+        "stealth"
+      ]
     },
     {
       "name": "LH1",
@@ -71,7 +84,11 @@
         "magazine": 15,
         "empty_reload": "2.85s",
         "tactical_reload": "1.95s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "long_range"
+      ]
     },
     {
       "name": "M11",
@@ -91,7 +108,11 @@
         "magazine": 40,
         "empty_reload": "1.85s",
         "tactical_reload": "1.55s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "close_range"
+      ]
     },
     {
       "name": "M26 Matter",
@@ -109,7 +130,11 @@
         "magazine": 8,
         "empty_reload": "2.45s",
         "tactical_reload": "2.05s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range"
+      ]
     },
     {
       "name": "Recurve Bow",
@@ -127,7 +152,13 @@
         "environmental_alt_fire": "Max Draw - 25",
         "alt_fire_body": "Max Draw - 126",
         "alt_fire_head": "Max Draw - 189 (1.5×)"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range",
+        "long_range",
+        "stealth"
+      ]
     },
     {
       "name": "SH1900",
@@ -145,7 +176,11 @@
         "magazine": 2,
         "empty_reload": "2.60s",
         "tactical_reload": "2.20s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range"
+      ]
     },
     {
       "name": "SR-84",
@@ -164,7 +199,11 @@
         "magazine": 6,
         "empty_reload": 3.35,
         "tactical_reload": 1.95
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "long_range"
+      ]
     },
     {
       "name": "Sword",
@@ -179,7 +218,11 @@
         "lunge_distance": "4.25m",
         "precision_zone": "9°",
         "environmental_alt_fire": 33
-      }
+      },
+      "tags": [
+        "melee",
+        "burst_damage"
+      ]
     },
     {
       "name": "Throwing Knives",
@@ -196,7 +239,12 @@
         "environmental_alt_fire": 40,
         "alt_fire_body": 140,
         "alt_fire_head": 210
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range",
+        "stealth"
+      ]
     },
     {
       "name": "V9S",
@@ -215,7 +263,11 @@
         "magazine": 18,
         "empty_reload": "1.50s",
         "tactical_reload": "1.25s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range"
+      ]
     },
     {
       "name": "XP-54",
@@ -234,7 +286,12 @@
         "magazine": 36,
         "empty_reload": "2.50s",
         "tactical_reload": "2.25s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "close_range",
+        "mid_range"
+      ]
     }
   ],
   "gadgets": [
@@ -252,7 +309,12 @@
         "priming_time": "1s",
         "max_deployed": 3,
         "health": 25
-      }
+      },
+      "tags": [
+        "breach",
+        "burst_damage",
+        "area_damage"
+      ]
     },
     {
       "name": "Gateway",
@@ -264,7 +326,11 @@
         "ammo": 2,
         "max_range": "60m",
         "duration": "20s"
-      }
+      },
+      "tags": [
+        "mobility",
+        "control"
+      ]
     },
     {
       "name": "Glitch Grenade",
@@ -277,7 +343,10 @@
         "ammo": 2,
         "priming_time": "1.5s",
         "duration": "5s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     },
     {
       "name": "Gravity Vortex",
@@ -289,7 +358,11 @@
         "ammo": 1,
         "health": 60,
         "duration": "Min - 7s Max - 10s"
-      }
+      },
+      "tags": [
+        "control",
+        "area_denial"
+      ]
     },
     {
       "name": "Infuser",
@@ -302,7 +375,10 @@
         "environment_dmg": 1,
         "rpm": 800,
         "healing": "Per shot - 7 Full magazine - 210"
-      }
+      },
+      "tags": [
+        "healing"
+      ]
     },
     {
       "name": "Mimic Device",
@@ -312,7 +388,10 @@
       "stats": {
         "cooldown": "3s",
         "max_range": "6.5m"
-      }
+      },
+      "tags": [
+        "stealth"
+      ]
     },
     {
       "name": "Nullifier",
@@ -324,7 +403,10 @@
         "ammo": 1,
         "max_range": "16m",
         "duration": "3.75s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     },
     {
       "name": "Thermal Bore",
@@ -337,7 +419,10 @@
         "damage": 25,
         "environment_dmg": "Over 3000",
         "damage_radius": "Inner - 2.5m Outer - 3m"
-      }
+      },
+      "tags": [
+        "breach"
+      ]
     },
     {
       "name": "Tracking Dart",
@@ -351,7 +436,10 @@
         "environment_dmg": 5,
         "duration": "13s",
         "rpm": 120
-      }
+      },
+      "tags": [
+        "info"
+      ]
     },
     {
       "name": "Translocator",
@@ -362,7 +450,10 @@
         "cooldown": "25s",
         "ammo": 1,
         "max_range": "Marking an Object - 15m Swap with Object - 50m"
-      }
+      },
+      "tags": [
+        "mobility"
+      ]
     },
     {
       "name": "Vanishing Bomb",
@@ -374,7 +465,10 @@
         "ammo": 1,
         "duration": "Self - 5s Teammates - 6.5s",
         "radius": "4m"
-      }
+      },
+      "tags": [
+        "stealth"
+      ]
     },
     {
       "name": "Sonar Grenade",
@@ -387,7 +481,10 @@
         "health": 25,
         "duration": "5.25s",
         "radius": "12m"
-      }
+      },
+      "tags": [
+        "info"
+      ]
     },
     {
       "name": "Flashbang",
@@ -398,7 +495,10 @@
         "cooldown": "18s",
         "ammo": 2,
         "duration": "Minimum 2s Maximum 5s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     },
     {
       "name": "Frag Grenade",
@@ -411,7 +511,11 @@
         "damage": 165,
         "environment_dmg": 900,
         "damage_radius": "Inner - 2.75m Outer - 5.5m"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "area_damage"
+      ]
     },
     {
       "name": "Gas Grenade",
@@ -425,7 +529,11 @@
         "priming_time": "0.5s",
         "duration": "8s",
         "radius": "4.5m"
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Goo Grenade",
@@ -436,7 +544,12 @@
         "cooldown": "30s",
         "ammo": 2,
         "health": "240 per Goo blob"
-      }
+      },
+      "tags": [
+        "control",
+        "cover",
+        "positioning"
+      ]
     },
     {
       "name": "Pyro Grenade",
@@ -448,7 +561,12 @@
         "ammo": 1,
         "damage": "Explosion - 40 Flame - 20/s Burn - 15.75/s",
         "duration": "12s"
-      }
+      },
+      "tags": [
+        "fire",
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Smoke Grenade",
@@ -460,7 +578,10 @@
         "ammo": 2,
         "duration": "13s",
         "radius": "4.5m"
-      }
+      },
+      "tags": [
+        "cover"
+      ]
     }
   ],
   "specializations": [
@@ -473,7 +594,10 @@
         "cooldown": "Energy-Based",
         "duration": "Min - 11s Max - 29s",
         "activation_costs": "33% of energy"
-      }
+      },
+      "tags": [
+        "stealth"
+      ]
     },
     {
       "name": "Evasive Dash",
@@ -484,7 +608,10 @@
       "stats": {
         "cooldown": "5s",
         "ammo": 2
-      }
+      },
+      "tags": [
+        "mobility"
+      ]
     },
     {
       "name": "Grappling Hook",
@@ -495,7 +622,11 @@
         "cooldown": "Minimum 4s Maximum 7.5s",
         "ammo": 1,
         "max_range": "25m"
-      }
+      },
+      "tags": [
+        "mobility",
+        "vertical"
+      ]
     }
   ]
 }

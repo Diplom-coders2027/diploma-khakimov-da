@@ -18,7 +18,11 @@
         "magazine": 14,
         "empty_reload": "3.00s",
         "tactical_reload": "2.20s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "BFR Titan",
@@ -37,7 +41,11 @@
         "magazine": 5,
         "empty_reload": 4.75,
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Flamethrower",
@@ -55,7 +63,13 @@
         "magazine": 30,
         "empty_reload": "3.55s",
         "tactical_reload": "3.55s"
-      }
+      },
+      "tags": [
+        "fire",
+        "area_denial",
+        "close_range",
+        "sustained_damage"
+      ]
     },
     {
       "name": "KS-23",
@@ -73,7 +87,12 @@
         "magazine": 6,
         "empty_reload": "4.36s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range",
+        "breach"
+      ]
     },
     {
       "name": "Lewis Gun",
@@ -92,7 +111,11 @@
         "magazine": 47,
         "empty_reload": "3.55s",
         "tactical_reload": "3.25s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "M134 Minigun",
@@ -111,7 +134,11 @@
         "magazine": 300,
         "empty_reload": "5.25s",
         "tactical_reload": "5.00s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "M60",
@@ -130,7 +157,11 @@
         "magazine": 70,
         "empty_reload": "3.55s",
         "tactical_reload": "3.55s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "MGL32",
@@ -146,7 +177,12 @@
         "empty_reload": "3.10s",
         "tactical_reload": "2.85s",
         "radius": "Inner - 2m Outer - 4m"
-      }
+      },
+      "tags": [
+        "area_damage",
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "SA1216",
@@ -164,7 +200,11 @@
         "magazine": "4×4",
         "empty_reload": "3.25s",
         "tactical_reload": "2.35s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range"
+      ]
     },
     {
       "name": "ShAK-50",
@@ -183,7 +223,12 @@
         "magazine": 20,
         "empty_reload": "3.20s",
         "tactical_reload": "2.40s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "close_range",
+        "mid_range"
+      ]
     },
     {
       "name": "Sledgehammer",
@@ -198,7 +243,12 @@
         "lunge_distance": "5m",
         "precision_zone": "10°",
         "environmental_alt_fire": "Over 2000"
-      }
+      },
+      "tags": [
+        "melee",
+        "burst_damage",
+        "breach"
+      ]
     },
     {
       "name": "Spear",
@@ -213,7 +263,11 @@
         "lunge_distance": "6.5m",
         "precision_zone": "8°",
         "environmental_alt_fire": "?"
-      }
+      },
+      "tags": [
+        "melee",
+        "burst_damage"
+      ]
     }
   ],
   "gadgets": [
@@ -228,7 +282,11 @@
         "health": 150,
         "duration": "20s",
         "radius": "High - 7m Wide - 4m"
-      }
+      },
+      "tags": [
+        "control",
+        "defense"
+      ]
     },
     {
       "name": "Barricade",
@@ -240,7 +298,11 @@
         "ammo": 2,
         "max_deployed": 4,
         "health": "800 per panel (environmental)"
-      }
+      },
+      "tags": [
+        "defense",
+        "cover"
+      ]
     },
     {
       "name": "C4",
@@ -256,7 +318,12 @@
         "priming_time": "1.9s",
         "max_deployed": 2,
         "health": 25
-      }
+      },
+      "tags": [
+        "breach",
+        "burst_damage",
+        "area_damage"
+      ]
     },
     {
       "name": "Dome Shield",
@@ -269,7 +336,11 @@
         "health": "Shield - 400hp Shield Decay - 66hp/s Projectile - ?hp",
         "duration": "5.5s",
         "radius": "4m"
-      }
+      },
+      "tags": [
+        "defense",
+        "cover"
+      ]
     },
     {
       "name": "Healing Emitter",
@@ -282,7 +353,10 @@
         "health": 200,
         "healing": "10/s → 15/s (over 2s)",
         "radius": "4m"
-      }
+      },
+      "tags": [
+        "healing"
+      ]
     },
     {
       "name": "Lockbolt",
@@ -296,7 +370,10 @@
         "health": "Anchor - 200",
         "max_range": "6m",
         "duration": "7s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     },
     {
       "name": "Pyro Mine",
@@ -312,7 +389,12 @@
         "max_deployed": 2,
         "health": 25,
         "duration": "10s"
-      }
+      },
+      "tags": [
+        "fire",
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "RPG-7",
@@ -325,7 +407,13 @@
         "damage": 110,
         "environment_dmg": "Over 2000",
         "damage_radius": "Inner - 1.5m Outer - 5.5m"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "area_damage",
+        "breach",
+        "long_range"
+      ]
     },
     {
       "name": "Proximity Sensor",
@@ -338,7 +426,11 @@
         "max_deployed": 2,
         "health": 25,
         "radius": "11m"
-      }
+      },
+      "tags": [
+        "info",
+        "defense"
+      ]
     },
     {
       "name": "Explosive Mine",
@@ -354,7 +446,12 @@
         "priming_time": "1.6s",
         "max_deployed": 2,
         "health": 25
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage",
+        "burst_damage"
+      ]
     },
     {
       "name": "Flashbang",
@@ -365,7 +462,10 @@
         "cooldown": "18s",
         "ammo": 2,
         "duration": "Minimum 2s Maximum 5s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     },
     {
       "name": "Frag Grenade",
@@ -378,7 +478,11 @@
         "damage": 165,
         "environment_dmg": 900,
         "damage_radius": "Inner - 2.75m Outer - 5.5m"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "area_damage"
+      ]
     },
     {
       "name": "Gas Grenade",
@@ -392,7 +496,11 @@
         "priming_time": "0.5s",
         "duration": "8s",
         "radius": "4.5m"
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Goo Grenade",
@@ -403,7 +511,12 @@
         "cooldown": "30s",
         "ammo": 2,
         "health": "240 per Goo blob"
-      }
+      },
+      "tags": [
+        "control",
+        "cover",
+        "positioning"
+      ]
     },
     {
       "name": "Pyro Grenade",
@@ -415,7 +528,12 @@
         "ammo": 1,
         "damage": "Explosion - 40 Flame - 20/s Burn - 15.75/s",
         "duration": "12s"
-      }
+      },
+      "tags": [
+        "fire",
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Smoke Grenade",
@@ -427,7 +545,10 @@
         "ammo": 2,
         "duration": "13s",
         "radius": "4.5m"
-      }
+      },
+      "tags": [
+        "cover"
+      ]
     }
   ],
   "specializations": [
@@ -441,7 +562,12 @@
         "damage": "100 Initial 40 Subsequent 50-200 Ground Slam",
         "damage_radius": "4m (Ground Slam)",
         "duration": "3s"
-      }
+      },
+      "tags": [
+        "close_range",
+        "breach",
+        "burst_damage"
+      ]
     },
     {
       "name": "Goo Gun",
@@ -453,7 +579,11 @@
         "ammo": 20,
         "health": "240 per Goo Blob",
         "rpm": 230
-      }
+      },
+      "tags": [
+        "control",
+        "cover"
+      ]
     },
     {
       "name": "Mesh Shield",
@@ -464,7 +594,11 @@
         "cooldown": "Energy-Based Not destroyed - 5s → 10 energy per second Destroyed - 15s → Restored to 300 energy",
         "health": "850 energy",
         "activation_costs": "225 energy when shield lowered"
-      }
+      },
+      "tags": [
+        "defense",
+        "cover"
+      ]
     },
     {
       "name": "Winch Claw",
@@ -476,7 +610,10 @@
         "damage": 5,
         "max_range": "12m",
         "duration": "Stun: 3m or less - 0.1s Max range - 0.5s"
-      }
+      },
+      "tags": [
+        "control"
+      ]
     }
   ]
 }
