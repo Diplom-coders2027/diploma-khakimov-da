@@ -3,13 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The finals calculator</title>
     <link rel="stylesheet" href="/css/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="/js/script.js" defer></script> 
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Saira:wght@400;700&family=Saira+Extra+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <script src="/js/script.js" defer></script>
+    <title>Document</title>
 </head>
-<body>
+<body class="infopage">
     <%- include('blocks/header') -%>
+    <main class="item_page">
+        <h1 class="itemlabel"><%= name %></h1>
+        <ul class="block_info">
+            <% Object.entries(stats).forEach(([key, value]) => { %>
+                <li class="item">
+                    <span class="stat_name"><%= prettify(key)%></span>
+                    <span class="stat_value"><%= value %></span>
+                </li>
+            <% }) %>
+        </ul>
+    </main>
 </body>
+</html>

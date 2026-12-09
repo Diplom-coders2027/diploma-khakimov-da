@@ -7,7 +7,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/5/55/AKM_Rank_1.png/100px-AKM_Rank_1.png.webp",
       "description": "Fully automatic assault rifle",
       "type": "Assault Rifle",
-      "unlock": "Free",
       "stats": {
         "body": 21,
         "head": "31.5 (1.5×)",
@@ -19,7 +18,11 @@
         "magazine": 34,
         "empty_reload": "2.35s",
         "tactical_reload": "2.35s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "CB-01 Repeater",
@@ -27,7 +30,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/3/30/CB-01_Repeater_Rank_1.png/100px-CB-01_Repeater_Rank_1.png.webp",
       "description": "A powerful lever-action marksman's rifle with a speed loader for quick empty reloads.",
       "type": "Marksman Rifle",
-      "unlock": 500,
       "stats": {
         "body": 84,
         "head": "126 (1.5×)",
@@ -39,7 +41,11 @@
         "magazine": 8,
         "empty_reload": "4.95s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Cerberus 12GA",
@@ -47,7 +53,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/8/8e/Cerberus_12GA_Rank_1.png/100px-Cerberus_12GA_Rank_1.png.webp",
       "description": "A triple-barreled, break-action shotgun loaded with incendiary shells.",
       "type": "Shotgun",
-      "unlock": 500,
       "stats": {
         "body": "9×13 (Max - 117) Burn - 15/s",
         "environmental": "7×13",
@@ -58,7 +63,12 @@
         "magazine": 3,
         "empty_reload": "2.85s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range",
+        "fire"
+      ]
     },
     {
       "name": "Chimera-XB",
@@ -66,7 +76,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/a/ae/Chimera-XB_Rank_1.png/100px-Chimera-XB_Rank_1.png.webp",
       "description": "Semi-automatic crossbow, capable of firing bolts with high accuracy in quick succession.",
       "type": "Marksman Rifle",
-      "unlock": "Aerialist",
       "stats": {
         "body": 45,
         "head": "67.5 (1.5×)",
@@ -78,7 +87,11 @@
         "magazine": 15,
         "empty_reload": "2.15s",
         "tactical_reload": "2.15s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "CL-40",
@@ -86,7 +99,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/b/b3/CL-40_Rank_1.png/100px-CL-40_Rank_1.png.webp",
       "description": "Pump-action grenade launcher",
       "type": "Grenade Launcher",
-      "unlock": "Free",
       "stats": {
         "body": "Direct - 105 Splash- from 79 to 11",
         "environmental": 300,
@@ -95,7 +107,12 @@
         "empty_reload": "4.75s",
         "tactical_reload": "Segmented",
         "radius": "Inner - 0.5m Outer - 3m"
-      }
+      },
+      "tags": [
+        "area_damage",
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Dual Blades",
@@ -103,14 +120,18 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/c/cb/Dual_Blades_Rank_1.png/100px-Dual_Blades_Rank_1.png.webp",
       "description": "Melee weapon balancing offense and defense. Delivers rapid strikes and can enter a defensive stance to deflect incoming bullets back at attackers.",
       "type": "Melee",
-      "unlock": 500,
       "stats": {
         "environmental": "20×2 → 25×2 → 30",
         "primary_attack": "Precise - 57×2 Glancing blow - 37×2",
         "alt_attack": "Deflect",
         "lunge_distance": "5m",
         "precision_zone": "12°"
-      }
+      },
+      "tags": [
+        "melee",
+        "burst_damage",
+        "defense"
+      ]
     },
     {
       "name": "FAMAS",
@@ -118,7 +139,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/4/45/FAMAS_Rank_1.png/100px-FAMAS_Rank_1.png.webp",
       "description": "Burst-fire assault rifle",
       "type": "Assault Rifle",
-      "unlock": "Hacker",
       "stats": {
         "body": 24,
         "head": 36,
@@ -130,7 +150,11 @@
         "magazine": 27,
         "empty_reload": "2.40s",
         "tactical_reload": "2.15s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "FCAR",
@@ -138,7 +162,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/a/a8/FCAR_Rank_1.png/100px-FCAR_Rank_1.png.webp",
       "description": "Heavy tactical assault rifle",
       "type": "Assault Rifle",
-      "unlock": "Free",
       "stats": {
         "body": 23,
         "head": 34.5,
@@ -150,7 +173,11 @@
         "magazine": 25,
         "empty_reload": "2.10s",
         "tactical_reload": "2.10s"
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Model 1887",
@@ -158,7 +185,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/e/ed/Model_1887_Rank_1.png/100px-Model_1887_Rank_1.png.webp",
       "description": "Lever-action shotgun firing pellets.",
       "type": "Shotgun",
-      "unlock": "Engineer",
       "stats": {
         "body": "13×9",
         "environmental": "6×9",
@@ -169,7 +195,12 @@
         "magazine": 7,
         "empty_reload": "4.4s",
         "tactical_reload": "Segmented"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "close_range",
+        "mid_range"
+      ]
     },
     {
       "name": "P90",
@@ -177,7 +208,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/6/6c/P90_Rank_1.png/100px-P90_Rank_1.png.webp",
       "description": "A distinctive submachine gun with high capacity magazines and a rapid fire rate",
       "type": "SMG",
-      "unlock": 500,
       "stats": {
         "body": 14,
         "head": 21,
@@ -189,7 +219,11 @@
         "magazine": 50,
         "empty_reload": 2.6,
         "tactical_reload": 2.35
-      }
+      },
+      "tags": [
+        "sustained_damage",
+        "close_range"
+      ]
     },
     {
       "name": "Pike-556",
@@ -197,7 +231,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/3/34/Pike-556_Rank_1.png/100px-Pike-556_Rank_1.png.webp",
       "description": "A scoped mid-range marksman rifle with heavy recoil that deals high damage at range",
       "type": "Marksman Rifle",
-      "unlock": 500,
       "stats": {
         "body": 49,
         "head": "85.75 (1.75×)",
@@ -209,7 +242,12 @@
         "magazine": 12,
         "empty_reload": "3.25s",
         "tactical_reload": "2.10s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range",
+        "long_range"
+      ]
     },
     {
       "name": "R .357",
@@ -217,7 +255,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/3/37/R_.357_Rank_1.png/100px-R_.357_Rank_1.png.webp",
       "description": "High-power revolver",
       "type": "Handgun",
-      "unlock": "Free",
       "stats": {
         "body": 74,
         "head": 148,
@@ -229,7 +266,11 @@
         "magazine": 6,
         "empty_reload": "2.50s",
         "tactical_reload": "2.20s"
-      }
+      },
+      "tags": [
+        "burst_damage",
+        "mid_range"
+      ]
     },
     {
       "name": "Riot Shield",
@@ -237,14 +278,18 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/0/0c/Riot_Shield_Rank_1.png/100px-Riot_Shield_Rank_1.png.webp",
       "description": "Carried shield; can be held close to the body for protection, raised to block incoming projectiles, or used as a close-range melee weapon",
       "type": "Melee",
-      "unlock": 500,
       "stats": {
         "environmental": "Primary Attack - 50 Shield Bash - 100",
         "primary_attack": "Precise - 86 Glancing blow - 60",
         "alt_attack": "Blocking Shield Bash - 50",
         "lunge_distance": "5m",
         "precision_zone": "10°"
-      }
+      },
+      "tags": [
+        "defense",
+        "cover",
+        "melee"
+      ]
     }
   ],
   "gadgets": [
@@ -253,57 +298,68 @@
       "link": "https://www.thefinals.wiki/wiki/APS_Turret",
       "image": "https://www.thefinals.wiki/w/images/thumb/0/03/APS_Turret_Rank_1.png/100px-APS_Turret_Rank_1.png.webp",
       "type": "Defensive",
-      "unlock": "Engineer",
       "stats": {
         "cooldown": "Destroyed - 30s Picked up manually - 5s Picked up remotely - 15s",
         "health": 175,
         "radius": "3m"
-      }
+      },
+      "tags": [
+        "defense",
+        "area_denial"
+      ]
     },
     {
       "name": "Breach Drill",
       "link": "https://www.thefinals.wiki/wiki/Breach_Drill",
       "image": "https://www.thefinals.wiki/w/images/thumb/8/8d/Breach_Drill_Rank_1.png/100px-Breach_Drill_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": 500,
       "stats": {
         "cooldown": "15s",
         "ammo": 1,
         "environment_dmg": "Over 2000"
-      }
+      },
+      "tags": [
+        "breach",
+        "area_damage",
+        "control"
+      ]
     },
     {
       "name": "Data Reshaper",
       "link": "https://www.thefinals.wiki/wiki/Data_Reshaper",
       "image": "https://www.thefinals.wiki/w/images/thumb/e/ea/Data_Reshaper_Rank_1.png/100px-Data_Reshaper_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Hacker",
       "stats": {
         "cooldown": "26s",
         "ammo": 2,
         "max_range": "21m"
-      }
+      },
+      "tags": [
+        "defense",
+        "anti_gadget"
+      ]
     },
     {
       "name": "Defibrillator",
       "link": "https://www.thefinals.wiki/wiki/Defibrillator",
       "image": "https://www.thefinals.wiki/w/images/thumb/e/e7/Defibrillator_Rank_1.png/100px-Defibrillator_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Medic",
       "stats": {
         "cooldown": "45s",
         "ammo": 1,
         "damage": 50,
         "duration": "Revive Sickness - 5s",
         "healing": "50% HP on Revive"
-      }
+      },
+      "tags": [
+        "revive"
+      ]
     },
     {
       "name": "Gas Mine",
       "link": "https://www.thefinals.wiki/wiki/Gas_Mine",
       "image": "https://www.thefinals.wiki/w/images/thumb/0/03/Gas_Mine_Rank_1.png/100px-Gas_Mine_Rank_1.png.webp",
       "type": "Defensive",
-      "unlock": "Free",
       "stats": {
         "cooldown": "27s",
         "ammo": 2,
@@ -312,14 +368,17 @@
         "max_deployed": 2,
         "health": 25,
         "duration": "Gas - 10s"
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage"
+      ]
     },
     {
       "name": "Glitch Trap",
       "link": "https://www.thefinals.wiki/wiki/Glitch_Trap",
       "image": "https://www.thefinals.wiki/w/images/thumb/7/7d/Glitch_Trap_Rank_1.png/100px-Glitch_Trap_Rank_1.png.webp",
       "type": "Defensive",
-      "unlock": "Engineer",
       "stats": {
         "cooldown": "20s",
         "ammo": 1,
@@ -327,155 +386,210 @@
         "max_deployed": 2,
         "health": 25,
         "max_range": "5m"
-      }
+      },
+      "tags": [
+        "control",
+        "area_denial"
+      ]
     },
     {
       "name": "Hover Pad",
       "link": "https://www.thefinals.wiki/wiki/Hover_Pad",
       "image": "https://www.thefinals.wiki/w/images/thumb/7/76/Hover_Pad_Rank_1.png/100px-Hover_Pad_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Aerialist",
       "stats": {
         "cooldown": "Destroyed - 11s Picked up - 3.5s",
         "ammo": 1,
         "max_deployed": 1,
         "health": 425
-      }
+      },
+      "tags": [
+        "vertical",
+        "positioning"
+      ]
     },
     {
       "name": "Jump Pad",
       "link": "https://www.thefinals.wiki/wiki/Jump_Pad",
       "image": "https://www.thefinals.wiki/w/images/thumb/e/ef/Jump_Pad_Rank_1.png/100px-Jump_Pad_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Medic",
       "stats": {
         "cooldown": "40s",
         "ammo": 1,
         "max_deployed": 1,
         "health": 250
-      }
+      },
+      "tags": [
+        "mobility",
+        "vertical"
+      ]
     },
     {
       "name": "Zipline",
       "link": "https://www.thefinals.wiki/wiki/Zipline",
       "image": "https://www.thefinals.wiki/w/images/thumb/4/49/Zipline_Rank_1.png/100px-Zipline_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Hacker",
       "stats": {
         "cooldown": "30s",
         "ammo": 1,
         "max_deployed": 1,
         "health": "100 (Environmental)"
-      }
+      },
+      "tags": [
+        "mobility",
+        "vertical"
+      ]
     },
     {
-      "name": "Flashbang",
-      "link": "https://www.thefinals.wiki/wiki/Flashbang",
-      "image": "https://www.thefinals.wiki/w/images/thumb/6/6e/Flashbang_Rank_1.png/100px-Flashbang_Rank_1.png.webp",
-      "type": "Offensive",
-      "unlock": "Free",
+      "name": "Sonar Grenade",
+      "link": "https://www.thefinals.wiki/wiki/Sonar_Grenade",
+      "image": "https://www.thefinals.wiki/w/images/thumb/c/ca/Sonar_Grenade_Rank_1.png/100px-Sonar_Grenade_Rank_1.png.webp",
+      "type": "Utility",
       "stats": {
-        "cooldown": "18s",
+        "cooldown": "34s",
         "ammo": 2,
-        "duration": "4.5s"
-      }
-    },
-    {
-      "name": "Frag Grenade",
-      "link": "https://www.thefinals.wiki/wiki/Frag_Grenade",
-      "image": "https://www.thefinals.wiki/w/images/thumb/7/78/Frag_Grenade_Rank_1.png/100px-Frag_Grenade_Rank_1.png.webp",
-      "type": "Offensive",
-      "unlock": "Free",
-      "stats": {
-        "cooldown": "20s",
-        "ammo": 1,
-        "damage": 140,
-        "environment_dmg": 900,
-        "damage_radius": "Inner - 2.75m Outer - 5.5m"
-      }
-    },
-    {
-      "name": "Gas Grenade",
-      "link": "https://www.thefinals.wiki/wiki/Gas_Grenade",
-      "image": "https://www.thefinals.wiki/w/images/thumb/a/a4/Gas_Grenade_Rank_1.png/100px-Gas_Grenade_Rank_1.png.webp",
-      "type": "Offensive",
-      "unlock": "Free",
-      "stats": {
-        "cooldown": "24s",
-        "ammo": 1,
-        "damage": "30/s→60/s(over 2s)",
-        "priming_time": "0.5s",
-        "duration": "12s",
-        "radius": "5m"
-      }
-    },
-    {
-      "name": "Goo Grenade",
-      "link": "https://www.thefinals.wiki/wiki/Goo_Grenade",
-      "image": "https://www.thefinals.wiki/w/images/thumb/9/93/Goo_Grenade_Rank_1.png/100px-Goo_Grenade_Rank_1.png.webp",
-      "type": "Defensive",
-      "unlock": "Free",
-      "stats": {
-        "cooldown": "30s",
-        "ammo": 2,
-        "health": "240 per Goo blob"
-      }
-    },
-    {
-      "name": "Pyro Grenade",
-      "link": "https://www.thefinals.wiki/wiki/Pyro_Grenade",
-      "image": "https://www.thefinals.wiki/w/images/thumb/d/dc/Pyro_Grenade_Rank_1.png/100px-Pyro_Grenade_Rank_1.png.webp",
-      "type": "Offensive",
-      "unlock": "Free",
-      "stats": {
-        "cooldown": "24s",
-        "ammo": 1,
-        "damage": "Flame - 20/s Burn - 15/s",
-        "duration": "12s"
-      }
-    },
-    {
-      "name": "Smoke Grenade",
-      "link": "https://www.thefinals.wiki/wiki/Smoke_Grenade",
-      "image": "https://www.thefinals.wiki/w/images/thumb/e/ee/Smoke_Grenade_Rank_1.png/100px-Smoke_Grenade_Rank_1.png.webp",
-      "type": "Defensive",
-      "unlock": "Free",
-      "stats": {
-        "cooldown": "50s",
-        "ammo": 2,
-        "duration": "9s"
-      }
+        "health": 25,
+        "duration": "5.25s",
+        "radius": "12m"
+      },
+      "tags": [
+        "info"
+      ]
     },
     {
       "name": "Proximity Sensor",
       "link": "https://www.thefinals.wiki/wiki/Proximity_Sensor",
       "image": "https://www.thefinals.wiki/w/images/thumb/c/c9/Proximity_Sensor_Rank_1.png/100px-Proximity_Sensor_Rank_1.png.webp",
       "type": "Utility",
-      "unlock": "Enforcer",
       "stats": {
         "cooldown": "20s",
         "ammo": 2,
         "max_deployed": 2,
         "health": 25,
         "radius": "11m"
-      }
+      },
+      "tags": [
+        "info",
+        "defense"
+      ]
     },
     {
       "name": "Explosive Mine",
       "link": "https://www.thefinals.wiki/wiki/Explosive_Mine",
       "image": "https://www.thefinals.wiki/w/images/thumb/2/24/Explosive_Mine_Rank_1.png/100px-Explosive_Mine_Rank_1.png.webp",
       "type": "Defensive",
-      "unlock": "Demolisher",
       "stats": {
         "cooldown": "15s",
         "ammo": 1,
-        "damage": 120,
+        "damage": 145,
         "environment_dmg": 1025,
         "damage_radius": "4.25m",
         "priming_time": "1.6s",
         "max_deployed": 2,
         "health": 25
-      }
+      },
+      "tags": [
+        "area_denial",
+        "area_damage",
+        "burst_damage"
+      ]
+    },
+    {
+      "name": "Flashbang",
+      "link": "https://www.thefinals.wiki/wiki/Flashbang",
+      "image": "https://www.thefinals.wiki/w/images/thumb/6/6e/Flashbang_Rank_1.png/100px-Flashbang_Rank_1.png.webp",
+      "type": "Offensive",
+      "stats": {
+        "cooldown": "18s",
+        "ammo": 2,
+        "duration": "Minimum 2s Maximum 5s"
+      },
+      "tags": [
+        "control"
+      ]
+    },
+    {
+      "name": "Frag Grenade",
+      "link": "https://www.thefinals.wiki/wiki/Frag_Grenade",
+      "image": "https://www.thefinals.wiki/w/images/thumb/7/78/Frag_Grenade_Rank_1.png/100px-Frag_Grenade_Rank_1.png.webp",
+      "type": "Offensive",
+      "stats": {
+        "cooldown": "20s",
+        "ammo": 1,
+        "damage": 165,
+        "environment_dmg": 900,
+        "damage_radius": "Inner - 2.75m Outer - 5.5m"
+      },
+      "tags": [
+        "burst_damage",
+        "area_damage"
+      ]
+    },
+    {
+      "name": "Gas Grenade",
+      "link": "https://www.thefinals.wiki/wiki/Gas_Grenade",
+      "image": "https://www.thefinals.wiki/w/images/thumb/a/a4/Gas_Grenade_Rank_1.png/100px-Gas_Grenade_Rank_1.png.webp",
+      "type": "Offensive",
+      "stats": {
+        "cooldown": "20s",
+        "ammo": 2,
+        "damage": "30/s→60/s(over 2s)",
+        "priming_time": "0.5s",
+        "duration": "8s",
+        "radius": "4.5m"
+      },
+      "tags": [
+        "area_denial",
+        "area_damage"
+      ]
+    },
+    {
+      "name": "Goo Grenade",
+      "link": "https://www.thefinals.wiki/wiki/Goo_Grenade",
+      "image": "https://www.thefinals.wiki/w/images/thumb/9/93/Goo_Grenade_Rank_1.png/100px-Goo_Grenade_Rank_1.png.webp",
+      "type": "Defensive",
+      "stats": {
+        "cooldown": "30s",
+        "ammo": 2,
+        "health": "240 per Goo blob"
+      },
+      "tags": [
+        "control",
+        "cover",
+        "positioning"
+      ]
+    },
+    {
+      "name": "Pyro Grenade",
+      "link": "https://www.thefinals.wiki/wiki/Pyro_Grenade",
+      "image": "https://www.thefinals.wiki/w/images/thumb/d/dc/Pyro_Grenade_Rank_1.png/100px-Pyro_Grenade_Rank_1.png.webp",
+      "type": "Offensive",
+      "stats": {
+        "cooldown": "24s",
+        "ammo": 1,
+        "damage": "Explosion - 40 Flame - 20/s Burn - 15.75/s",
+        "duration": "12s"
+      },
+      "tags": [
+        "fire",
+        "area_denial",
+        "area_damage"
+      ]
+    },
+    {
+      "name": "Smoke Grenade",
+      "link": "https://www.thefinals.wiki/wiki/Smoke_Grenade",
+      "image": "https://www.thefinals.wiki/w/images/thumb/e/ee/Smoke_Grenade_Rank_1.png/100px-Smoke_Grenade_Rank_1.png.webp",
+      "type": "Defensive",
+      "stats": {
+        "cooldown": "50s",
+        "ammo": 2,
+        "duration": "13s",
+        "radius": "4.5m"
+      },
+      "tags": [
+        "cover"
+      ]
     }
   ],
   "specializations": [
@@ -484,65 +598,64 @@
       "link": "https://www.thefinals.wiki/wiki/Dematerializer",
       "image": "https://www.thefinals.wiki/w/images/thumb/0/0d/Dematerializer_Rank_1.png/100px-Dematerializer_Rank_1.png.webp",
       "type": "Specialization",
-      "unlock": "Hacker",
       "stats": {
         "cooldown": "15s",
-        "duration": "15s",
-        "ammo": 3
-      }
+        "ammo": 3,
+        "duration": "15s"
+      },
+      "tags": [
+        "breach",
+        "mobility"
+      ]
     },
     {
       "name": "Guardian Turret",
       "link": "https://www.thefinals.wiki/wiki/Guardian_Turret",
       "image": "https://www.thefinals.wiki/w/images/thumb/a/a7/Guardian_Turret_Card.png/100px-Guardian_Turret_Card.png.webp",
       "type": "Specialization",
-      "unlock": "Engineer",
       "stats": {
         "cooldown": "Destroyed - 35s Picked up manually - 3s Picked up remotely - 10s",
-        "max_range": "20m",
         "damage": 6,
         "health": 300,
+        "max_range": "20m",
         "rpm": 400
-      }
+      },
+      "tags": [
+        "defense",
+        "area_denial",
+        "sustained_damage"
+      ]
     },
     {
       "name": "Healing Beam",
       "link": "https://www.thefinals.wiki/wiki/Healing_Beam",
       "image": "https://www.thefinals.wiki/w/images/thumb/b/b5/Healing_Beam_Card.png/100px-Healing_Beam_Card.png.webp",
       "type": "Specialization",
-      "unlock": "Free",
       "stats": {
         "cooldown": "Charge-Based Cooldown No overheating - 0.5s → 40 charge per second Overheating - 7.5s",
-        "duration": "5.5s",
-        "max_range": "10m 13m while healing",
         "health": "253 charge",
-        "healing": "46 per second"
-      }
+        "max_range": "10m 13m while healing",
+        "duration": "5.5s",
+        "healing": "50 per second"
+      },
+      "tags": [
+        "healing"
+      ]
     },
     {
       "name": "Shockwave",
       "link": "https://www.thefinals.wiki/wiki/Shockwave",
       "image": "https://www.thefinals.wiki/w/images/thumb/6/66/Shockwave_Card.png/100px-Shockwave_Card.png.webp",
       "type": "Specialization",
-      "unlock": "Aerialist",
       "stats": {
-        "cooldown": "12s",
-        "duration": "Glitch - 2s",
-        "ammo": 2
-      }
-    },
-    {
-      "name": "Recon Senses",
-      "link": "https://www.thefinals.wiki/wiki/Recon_Senses",
-      "image": "https://www.thefinals.wiki/w/images/thumb/9/99/Recon_Senses_Maintenance.png/100px-Recon_Senses_Maintenance.png.webp",
-      "type": "Specialization",
-      "unlock": 800,
-      "stats": {
-        "cooldown": "2x activation duration",
-        "duration": "10s",
-        "activation_costs": "1.5s",
-        "max_range": "30m"
-      }
+        "cooldown": "15s",
+        "ammo": 2,
+        "duration": "Glitch - 1s"
+      },
+      "tags": [
+        "control",
+        "close_range"
+      ]
     }
   ]
 }

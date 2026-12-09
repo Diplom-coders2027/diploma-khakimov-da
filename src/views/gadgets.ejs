@@ -12,5 +12,19 @@
 </head>
 <body>
     <%- include('blocks/header') -%>
+    <% groups.forEach(group => { %>
+        <h2 class="class_label"><%= group.label %></h2>
+        <ul class="class_weapons">
+            <% group.gadgets.forEach(w => { %>
+            <li class="weapon">
+                <a href="loadout/<%= slugify(w.name) %>">
+                <img src="<%= w.image %>" alt="<%= w.name %>">
+                <span class="weapon_name"><%= w.name %></span>
+                </a>
+            </li>
+            <% }) %>
+        </ul>
+        <% }) %>
+    
 </body>
 </html>
