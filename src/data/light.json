@@ -56,8 +56,8 @@
       "stats": {
         "environmental": 33,
         "primary_attack": "Precise - 70 Glancing blow - 49",
-        "alt_attack": "Precise - 85 Backstab - 340",
-        "lunge_distance": "5m",
+        "alt_attack": "Precise - 90 Backstab - 315",
+        "lunge_distance": "4.25m",
         "precision_zone": "9°",
         "environmental_alt_fire": 33
       },
@@ -74,11 +74,11 @@
       "description": "Semi-automatic battle rifle.",
       "type": "Marksman Rifle",
       "stats": {
-        "body": 44,
-        "head": "88 (2.0×)",
+        "body": 40,
+        "head": "80 (2.0×)",
         "environmental": 14,
-        "min_range": "50m",
-        "max_range": "55m",
+        "min_range": "35m",
+        "max_range": "45m",
         "multiplier": 0.75,
         "rpm": 270,
         "magazine": 15,
@@ -87,7 +87,7 @@
       },
       "tags": [
         "burst_damage",
-        "long_range"
+        "mid_range"
       ]
     },
     {
@@ -99,7 +99,7 @@
       "unlock": "Duelist",
       "stats": {
         "body": 16,
-        "head": 24,
+        "head": "24 (1.5×)",
         "environmental": 5,
         "min_range": "10m",
         "max_range": "20m",
@@ -189,8 +189,8 @@
       "description": "Bolt-action sniper rifle",
       "type": "Marksman Rifle",
       "stats": {
-        "body": 118,
-        "head": 236,
+        "body": 122,
+        "head": "244 (2×)",
         "environmental": 27,
         "min_range": "80m",
         "max_range": "100m",
@@ -213,9 +213,9 @@
       "type": "Melee",
       "stats": {
         "environmental": 33,
-        "primary_attack": "Precise - 110 Glancing blow - 71.5",
+        "primary_attack": "Precise - 100 Glancing blow - 65",
         "alt_attack": "Precise - 120 Glancing blow - 78",
-        "lunge_distance": "4.25m",
+        "lunge_distance": "4m",
         "precision_zone": "9°",
         "environmental_alt_fire": 33
       },
@@ -232,13 +232,13 @@
       "type": "Miscellaneous",
       "stats": {
         "body": 60,
-        "head": 90,
+        "head": "90 (1.5×)",
         "environmental": 20,
         "rpm": "89丨545.45丨27.7",
         "magazine": "∞",
         "environmental_alt_fire": 40,
         "alt_fire_body": 140,
-        "alt_fire_head": 210
+        "alt_fire_head": "210 (1.5×)"
       },
       "tags": [
         "burst_damage",
@@ -254,7 +254,7 @@
       "type": "Handgun",
       "stats": {
         "body": 38,
-        "head": 57,
+        "head": "57 (1.5×)",
         "environmental": 8,
         "min_range": "15m",
         "max_range": "20m",
@@ -277,13 +277,13 @@
       "type": "SMG",
       "stats": {
         "body": 16,
-        "head": 24,
+        "head": "24 (1.5×)",
         "environmental": 8,
         "min_range": "22.5m",
         "max_range": "32.5m",
         "multiplier": 0.52,
         "rpm": 880,
-        "magazine": 36,
+        "magazine": 34,
         "empty_reload": "2.50s",
         "tactical_reload": "2.25s"
       },
@@ -370,7 +370,7 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/a/ad/HPlus_Infuser_Rank_1.png/100px-HPlus_Infuser_Rank_1.png.webp",
       "type": "Utility",
       "stats": {
-        "cooldown": "Starts recharging - 10s Fully recharged - 14s",
+        "cooldown": "Starts recharging - 10s Fully recharged - 16s",
         "ammo": 30,
         "environment_dmg": 1,
         "rpm": 800,
@@ -626,6 +626,22 @@
       "tags": [
         "mobility",
         "vertical"
+      ]
+    },
+    {
+      "name": "True Sight",
+      "link": "https://www.thefinals.wiki/wiki/True_Sight",
+      "image": "https://www.thefinals.wiki/w/images/thumb/4/42/Thermal_Vision_Rank_1.png/100px-Thermal_Vision_Rank_1.png.webp",
+      "type": "Utility",
+      "stats": {
+        "cooldown": "1 energy/s",
+        "duration": "Maximum - 20s",
+        "activation_costs": "Activation - 5 energy Usage - 1 energy/s",
+        "ammo": "25 energy"
+      },
+      "tags": [
+        "info",
+        "anti_stealth"
       ]
     }
   ]

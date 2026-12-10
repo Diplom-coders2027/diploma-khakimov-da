@@ -1,0 +1,80 @@
+{
+  "light": [
+    {
+      "id": "light-stealth",
+      "name": "Stealth Flanker",
+      "tagline": "Cloak, slip behind the enemy, delete one player, leave.",
+      "specialization": "Cloaking Device",
+      "weapon": "SH1900",
+      "gadgets": ["Vanishing Bomb", "Breach Charge", "Gateway"]
+    },
+    {
+      "id": "light-skirmisher",
+      "name": "Rooftop Skirmisher",
+      "tagline": "Grappling Hook gives you height and escape routes. Easy to learn, hard to pin down.",
+      "specialization": "Grappling Hook",
+      "weapon": "XP-54",
+      "gadgets": ["Flashbang", "Frag Grenade", "Smoke Grenade"]
+    },
+    {
+      "id": "light-scout",
+      "name": "Long-Range Scout",
+      "tagline": "Pick fights from a distance, mark targets, help your team push.",
+      "specialization": "Grappling Hook",
+      "weapon": "SR-84",
+      "gadgets": ["Tracking Dart", "Smoke Grenade", "Goo Grenade"]
+    }
+  ],
+  "medium": [
+    {
+      "id": "medium-healer",
+      "name": "Support Healer",
+      "tagline": "The safest starting point in the game: heal, revive, keep the team alive.",
+      "specialization": "Healing Beam",
+      "weapon": "AKM",
+      "gadgets": ["Defibrillator", "Jump Pad", "Goo Grenade"]
+    },
+    {
+      "id": "medium-anchor",
+      "name": "Turret Anchor",
+      "tagline": "Hold the cashout: turrets and mines cover your flanks while you shoot.",
+      "specialization": "Guardian Turret",
+      "weapon": "FCAR",
+      "gadgets": ["Defibrillator", "Proximity Sensor", "Explosive Mine"]
+    },
+    {
+      "id": "medium-breacher",
+      "name": "Demolition Breacher",
+      "tagline": "Open new routes through walls and floors, then punish whoever is inside.",
+      "specialization": "Dematerializer",
+      "weapon": "CL-40",
+      "gadgets": ["Breach Drill", "Zipline", "Frag Grenade"]
+    }
+  ],
+  "heavy": [
+    {
+      "id": "heavy-tank",
+      "name": "Shield Tank",
+      "tagline": "Be the wall. Put cover down, push forward and let the team follow.",
+      "specialization": "Mesh Shield",
+      "weapon": "M60",
+      "gadgets": ["Dome Shield", "Barricade", "Healing Emitter"]
+    },
+    {
+      "id": "heavy-demo",
+      "name": "Demolition Heavy",
+      "tagline": "Blow up the cashout area and everyone standing in it.",
+      "specialization": "Charge 'N' Slam",
+      "weapon": "M60",
+      "gadgets": ["RPG-7", "C4", "Dome Shield"]
+    },
+    {
+      "id": "heavy-fire",
+      "name": "Fire Controller",
+      "tagline": "Fire and goo force enemies out of position. Great for defending a cashbox.",
+      "specialization": "Goo Gun",
+      "weapon": "Flamethrower",
+      "gadgets": ["Pyro Mine", "Dome Shield", "Goo Grenade"]
+    }
+  ]
+}

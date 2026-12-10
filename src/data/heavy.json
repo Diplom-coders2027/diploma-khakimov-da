@@ -9,7 +9,7 @@
       "type": "Handgun",
       "stats": {
         "body": 46,
-        "head": 92,
+        "head": "92 (2.0×)",
         "environmental": 18,
         "min_range": "32m",
         "max_range": "39m",
@@ -31,8 +31,8 @@
       "description": "An experimental hand cannon firing high-caliber bullets, able to deliver high impact even at longer ranges.",
       "type": "Handgun",
       "stats": {
-        "body": 90,
-        "head": "135 (1.5×)",
+        "body": 95,
+        "head": "142.5 (1.5×)",
         "environmental": 95,
         "min_range": "25m",
         "max_range": "40m",
@@ -54,7 +54,7 @@
       "description": "Emits a stream of burning fuel that burns and damages contestants",
       "type": "Miscellaneous",
       "stats": {
-        "body": "Hit - 30 Burn - 15/s",
+        "body": "Hit - 26 Burn - 15.75/s",
         "environmental": 2,
         "min_range": "7.4m",
         "max_range": "7.4m",
@@ -78,7 +78,7 @@
       "description": "Pump-action shotgun that fires slugs that deal high arena damage",
       "type": "Shotgun",
       "stats": {
-        "body": 104,
+        "body": 100,
         "environmental": 1000,
         "min_range": "12m",
         "max_range": "22m",
@@ -102,12 +102,12 @@
       "type": "LMG",
       "stats": {
         "body": 23,
-        "head": 34.5,
+        "head": "34.5 (1.5×)",
         "environmental": 12,
         "min_range": "35m",
         "max_range": "40m",
         "multiplier": 0.67,
-        "rpm": 500,
+        "rpm": 520,
         "magazine": 47,
         "empty_reload": "3.55s",
         "tactical_reload": "3.25s"
@@ -148,12 +148,12 @@
       "type": "LMG",
       "stats": {
         "body": 20,
-        "head": 30,
+        "head": "30 (1.5×)",
         "environmental": 9,
         "min_range": "25m",
         "max_range": "35m",
         "multiplier": 0.5,
-        "rpm": 580,
+        "rpm": 600,
         "magazine": 70,
         "empty_reload": "3.55s",
         "tactical_reload": "3.55s"
@@ -191,14 +191,14 @@
       "description": "Rapid-fire, semi-automatic shotgun with a quad-tube magazine",
       "type": "Shotgun",
       "stats": {
-        "body": "6×12",
-        "environmental": "1×12",
+        "body": "6×12 (Max - 72)",
+        "environmental": "1×12 (Max - 12)",
         "min_range": "12.5m",
         "max_range": "20m",
-        "multiplier": 0.62,
+        "multiplier": 0.67,
         "rpm": 190,
         "magazine": "4×4",
-        "empty_reload": "3.25s",
+        "empty_reload": "Full Reload - 3.25s Magazine Swap - 0.80s",
         "tactical_reload": "2.35s"
       },
       "tags": [
@@ -213,9 +213,9 @@
       "description": "A high-caliber automatic rifle that fires multiple bullets per round.",
       "type": "Assault Rifle",
       "stats": {
-        "body": "15×2",
-        "head": "22.5×2",
-        "environmental": "7×2",
+        "body": "15×2 (Max - 30)",
+        "head": "22.5(1.5×)×2 (Max - 45)",
+        "environmental": "7×2 (Max - 14)",
         "min_range": "15m",
         "max_range": "25m",
         "multiplier": 0.65,
@@ -240,7 +240,7 @@
         "environmental": 685,
         "primary_attack": "Precise - 120 Glancing blow - 90",
         "alt_attack": "Precise - 200 Glancing blow - 150",
-        "lunge_distance": "5m",
+        "lunge_distance": "4.5m",
         "precision_zone": "10°",
         "environmental_alt_fire": "Over 2000"
       },
@@ -260,7 +260,7 @@
         "environmental": "?",
         "primary_attack": "Precise - 82 Glancing blow - 57",
         "alt_attack": "75 → 125 → 150",
-        "lunge_distance": "6.5m",
+        "lunge_distance": "5.75m",
         "precision_zone": "8°",
         "environmental_alt_fire": "?"
       },

@@ -4,7 +4,7 @@ from bs4 import BeautifulSoup
 from urllib.parse import urljoin
 import time
 
-url = "https://www.thefinals.wiki/wiki/Specializations"  
+url = "https://www.thefinals.wiki/wiki/Gadgets"  
 headers = {"User-Agent": "Mozilla/5.0"}
 
 def get_page(url, headers, retries=3, delay=2):
@@ -91,7 +91,7 @@ for w in weapons:
         if key not in fieldnames:
             fieldnames.append(key)
 
-with open("Specializations.csv", "w", newline="", encoding="utf-8-sig") as f:
+with open("gadgets.csv", "w", newline="", encoding="utf-8-sig") as f:
     writer = csv.DictWriter(f, fieldnames=fieldnames, restval="")
     writer.writeheader()
     writer.writerows(weapons) 

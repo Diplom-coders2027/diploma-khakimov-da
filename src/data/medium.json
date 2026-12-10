@@ -15,7 +15,7 @@
         "max_range": "37.5m",
         "multiplier": 0.55,
         "rpm": 600,
-        "magazine": 34,
+        "magazine": 36,
         "empty_reload": "2.35s",
         "tactical_reload": "2.35s"
       },
@@ -31,12 +31,12 @@
       "description": "A powerful lever-action marksman's rifle with a speed loader for quick empty reloads.",
       "type": "Marksman Rifle",
       "stats": {
-        "body": 84,
-        "head": "126 (1.5×)",
+        "body": 85,
+        "head": "132 (1.5×)",
         "environmental": 25,
         "min_range": "35m",
         "max_range": "40m",
-        "multiplier": 0.64,
+        "multiplier": 0.66,
         "rpm": 78,
         "magazine": 8,
         "empty_reload": "4.95s",
@@ -54,7 +54,7 @@
       "description": "A triple-barreled, break-action shotgun loaded with incendiary shells.",
       "type": "Shotgun",
       "stats": {
-        "body": "9×13 (Max - 117) Burn - 15/s",
+        "body": "9×13 (Max - 117) Burn - 15.75/s",
         "environmental": "7×13",
         "min_range": "10m",
         "max_range": "20m",
@@ -77,13 +77,13 @@
       "description": "Semi-automatic crossbow, capable of firing bolts with high accuracy in quick succession.",
       "type": "Marksman Rifle",
       "stats": {
-        "body": 45,
-        "head": "67.5 (1.5×)",
+        "body": 48,
+        "head": "72 (1.5×)",
         "environmental": 12,
         "min_range": "17.5m",
         "max_range": "27.5m",
         "multiplier": 0.53,
-        "rpm": 260,
+        "rpm": 280,
         "magazine": 15,
         "empty_reload": "2.15s",
         "tactical_reload": "2.15s"
@@ -122,10 +122,10 @@
       "type": "Melee",
       "stats": {
         "environmental": "20×2 → 25×2 → 30",
-        "primary_attack": "Precise - 57×2 Glancing blow - 37×2",
-        "alt_attack": "Deflect",
+        "primary_attack": "Precise - 60×2 Glancing blow - 39×2",
+        "alt_attack": "Precise - 155 Glancing blow - 100 Deflect",
         "lunge_distance": "5m",
-        "precision_zone": "12°"
+        "precision_zone": "14°"
       },
       "tags": [
         "melee",
@@ -141,7 +141,7 @@
       "type": "Assault Rifle",
       "stats": {
         "body": 24,
-        "head": 36,
+        "head": "36 (1.5×)",
         "environmental": 9,
         "min_range": "33.5m",
         "max_range": "42.5m",
@@ -163,14 +163,14 @@
       "description": "Heavy tactical assault rifle",
       "type": "Assault Rifle",
       "stats": {
-        "body": 23,
-        "head": 34.5,
+        "body": 25,
+        "head": "37.5 (1.5×)",
         "environmental": 11,
         "min_range": "35m",
         "max_range": "40m",
         "multiplier": 0.55,
-        "rpm": 530,
-        "magazine": 25,
+        "rpm": 500,
+        "magazine": 20,
         "empty_reload": "2.10s",
         "tactical_reload": "2.10s"
       },
@@ -186,8 +186,8 @@
       "description": "Lever-action shotgun firing pellets.",
       "type": "Shotgun",
       "stats": {
-        "body": "13×9",
-        "environmental": "6×9",
+        "body": "13×9 (Max - 117)",
+        "environmental": "6×9 (Max - 54)",
         "min_range": "20m",
         "max_range": "30m",
         "multiplier": 0.65,
@@ -209,8 +209,8 @@
       "description": "A distinctive submachine gun with high capacity magazines and a rapid fire rate",
       "type": "SMG",
       "stats": {
-        "body": 14,
-        "head": 21,
+        "body": 15,
+        "head": "22.5 (1.5×)",
         "environmental": 6,
         "min_range": "18m",
         "max_range": "24m",
@@ -232,8 +232,8 @@
       "description": "A scoped mid-range marksman rifle with heavy recoil that deals high damage at range",
       "type": "Marksman Rifle",
       "stats": {
-        "body": 49,
-        "head": "85.75 (1.75×)",
+        "body": 50,
+        "head": "75 (1.5×)",
         "environmental": 22,
         "min_range": "40m",
         "max_range": "50m",
@@ -256,8 +256,8 @@
       "description": "High-power revolver",
       "type": "Handgun",
       "stats": {
-        "body": 74,
-        "head": 148,
+        "body": 76,
+        "head": "152 (2.0×)",
         "environmental": 25,
         "min_range": "27.5m",
         "max_range": "44m",
@@ -280,7 +280,7 @@
       "type": "Melee",
       "stats": {
         "environmental": "Primary Attack - 50 Shield Bash - 100",
-        "primary_attack": "Precise - 86 Glancing blow - 60",
+        "primary_attack": "Precise - 90 Glancing blow - 63",
         "alt_attack": "Blocking Shield Bash - 50",
         "lunge_distance": "5m",
         "precision_zone": "10°"
@@ -633,7 +633,7 @@
       "type": "Specialization",
       "stats": {
         "cooldown": "Charge-Based Cooldown No overheating - 0.5s → 40 charge per second Overheating - 7.5s",
-        "health": "253 charge",
+        "health": "275 charge",
         "max_range": "10m 13m while healing",
         "duration": "5.5s",
         "healing": "50 per second"

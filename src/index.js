@@ -6,7 +6,9 @@ const PORT = 5000
 
 app.set('view engine', 'ejs')
 app.use(express.urlencoded({extended: false}))
-app.use(express.static('public'))
+app.use(express.static(path.join(__dirname, 'public')))
+// Делаем JSON из корневой папки data доступными браузерному builder.js.
+app.use('/data', express.static(path.join(__dirname, 'data')))
 
 app.get('/', (req,res) => {
     res.render('index')

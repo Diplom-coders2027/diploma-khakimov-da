@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/builder.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Saira:wght@400;700&family=Saira+Extra+Condensed:wght@400;700&display=swap" rel="stylesheet">
@@ -15,23 +16,51 @@
     <h1 class="main_title">Create your own build...</h1>
 
     <section class="build">
-        <button class="slot slot_class" data-type="class">Build</button>
+        <button class="slot slot_class" data-type="class" data-label="Build">Build</button>
 
         <ul class="build_slots build_main">
-            <li><button class="slot" data-type="specialization">Spec.</button></li>
-            <li><button class="slot" data-type="weapon">Weapon</button></li>
-            <li><button class="slot" data-type="gadget">Gadget</button></li>
-            <li><button class="slot" data-type="gadget">Gadget</button></li>
-            <li><button class="slot" data-type="gadget">Gadget</button></li>
+            <li><button class="slot" data-type="specialization" data-label="Spec." disabled>Spec.</button></li>
+            <li><button class="slot" data-type="weapon" data-label="Weapon" disabled>Weapon</button></li>
+            <li><button class="slot" data-type="gadget" data-label="Gadget" disabled>Gadget</button></li>
+            <li><button class="slot" data-type="gadget" data-label="Gadget" disabled>Gadget</button></li>
+            <li><button class="slot" data-type="gadget" data-label="Gadget" disabled>Gadget</button></li>
         </ul>
 
         <ul class="build_slots build_reserve">
-            <li><button class="slot" data-type="reserve">Reserve</button></li>
-            <li><button class="slot" data-type="reserve">Reserve</button></li>
-            <li><button class="slot" data-type="reserve">Reserve</button></li>
-            <li><button class="slot" data-type="reserve">Reserve</button></li>
+            <li><button class="slot" data-type="reserve" data-label="Reserve" disabled>Reserve</button></li>
+            <li><button class="slot" data-type="reserve" data-label="Reserve" disabled>Reserve</button></li>
+            <li><button class="slot" data-type="reserve" data-label="Reserve" disabled>Reserve</button></li>
+            <li><button class="slot" data-type="reserve" data-label="Reserve" disabled>Reserve</button></li>
         </ul>
     </section>
+
+    <div class="build_actions">
+        <button type="button" class="btn_reset" id="reset_build">Reset build</button>
+    </div>
+
+    <!-- СТАРТОВЫЕ БИЛДЫ (под калькулятором) -->
+    <section class="starter_builds" aria-live="polite">
+        <h2 class="starter_title" id="starter_title">Starter builds</h2>
+        <p class="starter_hint" id="starter_hint">Pick a class above to see ready-made builds for it.</p>
+        <div class="starter_list" id="starter_list"></div>
+    </section>
+
+    <!-- ВЫДВИЖНОЕ МЕНЮ ВЫБОРА ПРЕДМЕТОВ -->
+    <div class="drawer_overlay" id="drawer_overlay" hidden></div>
+    <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer_title" aria-hidden="true">
+        <div class="drawer_head">
+            <h2 class="drawer_title" id="drawer_title"></h2>
+            <button type="button" class="drawer_close" id="drawer_close" aria-label="Close">&times;</button>
+        </div>
+        <p class="drawer_meta" id="drawer_meta"></p>
+        <div class="drawer_body" id="drawer_body"></div>
+        <div class="drawer_foot">
+            <button type="button" class="btn_ghost" id="drawer_toggle" hidden></button>
+            <button type="button" class="btn_ghost" id="drawer_clear" hidden>Clear slot</button>
+        </div>
+    </aside>
+
+    <script src="/js/builder.js" defer></script>
     
 </body>
     
