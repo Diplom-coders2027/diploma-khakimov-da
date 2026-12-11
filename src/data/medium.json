@@ -639,7 +639,8 @@
         "healing": "50 per second"
       },
       "tags": [
-        "healing"
+        "healing_beam"
+        
       ]
     },
     {

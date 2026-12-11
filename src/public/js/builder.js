@@ -28,7 +28,7 @@
     mobility:         ['close_range', 'burst_damage', 'breach', 'vertical'],
     vertical:         ['mobility', 'positioning', 'long_range'],
     healing:          ['cover', 'defense', 'sustained_damage', 'revive'],
-    revive:           ['cover', 'defense', 'healing', 'control'],
+    revive:           ['cover', 'defense', 'healing_beam', 'control'],
     defense:          ['healing', 'revive', 'area_denial', 'sustained_damage', 'cover'],
     cover:            ['sustained_damage', 'healing', 'mid_range', 'revive'],
     area_denial:      ['defense', 'control', 'sustained_damage', 'cover'],
@@ -39,10 +39,11 @@
     info:             ['burst_damage', 'long_range', 'stealth', 'mid_range'],
     positioning:      ['mid_range', 'cover', 'vertical'],
     anti_stealth:     ['info', 'control'],
-    anti_gadget:      ['info', 'control']
+    anti_gadget:      ['info', 'control'],
+    healing_beam :    ['mobility','vertical', 'defense', 'mid_range', 'revive']
   };
   // Роли, которые не стоит дублировать среди гаджетов (два лечилки/две зиплайны - плохо)
-  const UNIQUE_ROLES = ['healing', 'revive', 'mobility', 'info', 'cover', 'breach', 'vertical'];
+  const UNIQUE_ROLES = ['healing', 'revive', 'info', 'cover', 'breach', 'vertical'];
 
   /* ───────── DOM ───────── */
   const $ = (s, r = document) => r.querySelector(s);
@@ -186,7 +187,7 @@
     const data = await loadClass(state.cls);
     if (state.drawerFor !== idx) return;  // пока грузилось - меню закрыли
 
-    const types = slotType === 'reserve' ? ['weapon', 'gadget', 'specialization'] : [slotType];
+    const types = slotType === 'reserve' ? ['weapon', 'gadget'] : [slotType];
     dTitle.textContent = `Choose: ${TYPE_TITLE[slotType]}`;
 
     // оценка всех кандидатов
