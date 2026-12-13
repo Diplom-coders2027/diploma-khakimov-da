@@ -566,7 +566,8 @@
       "tags": [
         "close_range",
         "breach",
-        "burst_damage"
+        "burst_damage",
+        "mobility"
       ]
     },
     {

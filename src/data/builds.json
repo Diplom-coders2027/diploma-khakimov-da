@@ -1,80 +1,206 @@
 {
   "light": [
     {
-      "id": "light-stealth",
-      "name": "Stealth Flanker",
-      "tagline": "Cloak, slip behind the enemy, delete one player, leave.",
+      "id": "light-spotter",
+      "name": "Spotter",
+      "tagline": "True Sight reveals enemies and their gadgets. Translocator and Vanishing Bomb get you out of trouble.",
+      "specialization": "True Sight",
+      "weapon": "ARN-220",
+      "gadgets": [
+        "Translocator",
+        "Vanishing Bomb",
+        "Smoke Grenade"
+      ],
+      "reserve": [
+        "XP-54",
+        "Mimic Device",
+        "Goo Grenade",
+        "Frag Grenade"
+      ]
+    },
+    {
+      "id": "light-dasher",
+      "name": "Dasher",
+      "tagline": "Evasive Dash plus Translocator and Vanishing Bomb: hit, dash away, disappear.",
+      "specialization": "Evasive Dash",
+      "weapon": "ARN-220",
+      "gadgets": [
+        "Translocator",
+        "Vanishing Bomb",
+        "Frag Grenade"
+      ],
+      "reserve": [
+        "XP-54",
+        "M11",
+        "Throwing Knives",
+        "Pyro Grenade"
+      ]
+    },
+    {
+      "id": "light-cloak",
+      "name": "Cloak Duelist",
+      "tagline": "Cloaking Device with a V9S pistol: approach unseen, burst, vanish.",
       "specialization": "Cloaking Device",
-      "weapon": "SH1900",
-      "gadgets": ["Vanishing Bomb", "Breach Charge", "Gateway"]
+      "weapon": "V9S",
+      "gadgets": [
+        "Translocator",
+        "Vanishing Bomb",
+        "Pyro Grenade"
+      ],
+      "reserve": [
+        "93R",
+        "ARN-220",
+        "Infuser",
+        "Sonar Grenade"
+      ]
     },
     {
-      "id": "light-skirmisher",
-      "name": "Rooftop Skirmisher",
-      "tagline": "Grappling Hook gives you height and escape routes. Easy to learn, hard to pin down.",
+      "id": "light-archer",
+      "name": "Rooftop Archer",
+      "tagline": "Recurve Bow from height. Grappling Hook, Translocator and Gateway keep you on the move.",
       "specialization": "Grappling Hook",
-      "weapon": "XP-54",
-      "gadgets": ["Flashbang", "Frag Grenade", "Smoke Grenade"]
-    },
-    {
-      "id": "light-scout",
-      "name": "Long-Range Scout",
-      "tagline": "Pick fights from a distance, mark targets, help your team push.",
-      "specialization": "Grappling Hook",
-      "weapon": "SR-84",
-      "gadgets": ["Tracking Dart", "Smoke Grenade", "Goo Grenade"]
+      "weapon": "Recurve Bow",
+      "gadgets": [
+        "Translocator",
+        "Sonar Grenade",
+        "Gateway"
+      ],
+      "reserve": [
+        "SR-84",
+        "ARN-220",
+        "Vanishing Bomb",
+        "Gas Grenade"
+      ]
     }
   ],
   "medium": [
     {
-      "id": "medium-healer",
-      "name": "Support Healer",
-      "tagline": "The safest starting point in the game: heal, revive, keep the team alive.",
+      "id": "medium-medic",
+      "name": "Medic",
+      "tagline": "Healing Beam and Defibrillator keep the team alive; Jump Pad keeps it moving.",
       "specialization": "Healing Beam",
       "weapon": "AKM",
-      "gadgets": ["Defibrillator", "Jump Pad", "Goo Grenade"]
+      "gadgets": [
+        "Jump Pad",
+        "Defibrillator",
+        "Proximity Sensor"
+      ],
+      "reserve": [
+        "CL-40",
+        "P90",
+        "Explosive Mine",
+        "Zipline"
+      ]
     },
     {
-      "id": "medium-anchor",
-      "name": "Turret Anchor",
-      "tagline": "Hold the cashout: turrets and mines cover your flanks while you shoot.",
+      "id": "medium-turret",
+      "name": "Turret Medium",
+      "tagline": "Guardian Turret covers a flank while Jump Pad and Goo Grenade handle movement and control.",
       "specialization": "Guardian Turret",
-      "weapon": "FCAR",
-      "gadgets": ["Defibrillator", "Proximity Sensor", "Explosive Mine"]
+      "weapon": "R .357",
+      "gadgets": [
+        "Jump Pad",
+        "Goo Grenade",
+        "Explosive Mine"
+      ],
+      "reserve": [
+        "AKM",
+        "Chimera-XB",
+        "APS Turret",
+        "Defibrillator"
+      ]
+    },
+    {
+      "id": "medium-shockwave",
+      "name": "Shockwave Brawler",
+      "tagline": "Close the distance with Jump Pad, lock the enemy down with Goo and Flashbang, finish with the shotgun.",
+      "specialization": "Shockwave",
+      "weapon": "Cerberus 12GA",
+      "gadgets": [
+        "Jump Pad",
+        "Goo Grenade",
+        "Flashbang"
+      ],
+      "reserve": [
+        "Dual Blades",
+        "Defibrillator",
+        "AKM",
+        "Frag Grenade"
+      ]
     },
     {
       "id": "medium-breacher",
-      "name": "Demolition Breacher",
-      "tagline": "Open new routes through walls and floors, then punish whoever is inside.",
+      "name": "Breacher",
+      "tagline": "Dematerializer opens routes; Zipline gets you through and Defibrillator backs the team up.",
       "specialization": "Dematerializer",
-      "weapon": "CL-40",
-      "gadgets": ["Breach Drill", "Zipline", "Frag Grenade"]
+      "weapon": "AKM",
+      "gadgets": [
+        "Zipline",
+        "Pyro Grenade",
+        "Defibrillator"
+      ],
+      "reserve": [
+        "P90",
+        "Frag Grenade",
+        "Sonar Grenade",
+        "Data Reshaper"
+      ]
     }
   ],
   "heavy": [
     {
       "id": "heavy-tank",
       "name": "Shield Tank",
-      "tagline": "Be the wall. Put cover down, push forward and let the team follow.",
+      "tagline": "Mesh Shield and Dome Shield up front, Healing Emitter to stay in the fight, Lockbolt to pin targets.",
       "specialization": "Mesh Shield",
       "weapon": "M60",
-      "gadgets": ["Dome Shield", "Barricade", "Healing Emitter"]
+      "gadgets": [
+        "Lockbolt",
+        "Healing Emitter",
+        "Dome Shield"
+      ],
+      "reserve": [
+        "RPG-7",
+        "Barricade",
+        "C4",
+        "KS-23"
+      ]
     },
     {
       "id": "heavy-demo",
       "name": "Demolition Heavy",
-      "tagline": "Blow up the cashout area and everyone standing in it.",
+      "tagline": "Charge 'N' Slam and RPG-7 break the area open; Dome Shield and Barricade protect you.",
       "specialization": "Charge 'N' Slam",
-      "weapon": "M60",
-      "gadgets": ["RPG-7", "C4", "Dome Shield"]
+      "weapon": "Lewis Gun",
+      "gadgets": [
+        "RPG-7",
+        "Dome Shield",
+        "Barricade"
+      ],
+      "reserve": [
+        ".50 Akimbo",
+        "MGL32",
+        "Pyro Mine",
+        "C4"
+      ]
     },
     {
-      "id": "heavy-fire",
-      "name": "Fire Controller",
-      "tagline": "Fire and goo force enemies out of position. Great for defending a cashbox.",
-      "specialization": "Goo Gun",
-      "weapon": "Flamethrower",
-      "gadgets": ["Pyro Mine", "Dome Shield", "Goo Grenade"]
+      "id": "heavy-melee",
+      "name": "Melee Heavy",
+      "tagline": "Winch Claw pulls targets in, Sledgehammer finishes them; shields cover you on the way.",
+      "specialization": "Winch Claw",
+      "weapon": "Sledgehammer",
+      "gadgets": [
+        "RPG-7",
+        "Dome Shield",
+        "Barricade"
+      ],
+      "reserve": [
+        "Spear",
+        "KS-23",
+        ".50 Akimbo",
+        "C4"
+      ]
     }
   ]
 }

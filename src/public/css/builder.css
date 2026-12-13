@@ -254,3 +254,57 @@ body.no_scroll { overflow: hidden; }
 @media (max-width: 1100px) {
   .starter_items { grid-template-columns: repeat(5, 1fr); }
 }
+
+/* бейдж "Core pick" - обязательная связка */
+.pick_core { background: #F7BB2B; color: #1D1A20; margin-left: 4px; }
+
+/* ===== ПРОВЕРКА БИЛДА (роль и потребности) ===== */
+.build_check {
+  max-width: 900px;
+  margin: 24px auto 0;
+  padding: 0 var(--header-pad-x);
+}
+.build_check[hidden] { display: none; }
+.check_title {
+  margin: 0 0 8px;
+  font-size: var(--class-label-size);
+  font-style: italic;
+  text-transform: uppercase;
+  text-align: center;
+}
+.check_hint { text-align: center; font-size: var(--item-info-font-size); margin: 0; }
+.check_role {
+  margin-bottom: 12px;
+  padding: 14px 18px;
+  background: #1D1A20;
+  color: #fff;
+  border-radius: 12px;
+}
+.check_role_name {
+  margin: 0;
+  font-size: calc(var(--item-info-font-size) + 10px);
+  font-style: italic;
+  text-transform: uppercase;
+  color: #F7BB2B;
+}
+.check_summary { margin: 2px 0 10px; font-size: var(--item-info-font-size); opacity: 0.85; }
+.check_list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.check_list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  font-size: var(--item-info-font-size);
+}
+.check_list li.ok b { color: #7ddc7d; }
+.check_list li.miss b { color: #ff7b6b; }
+.check_list li small { flex-basis: 100%; font-size: calc(var(--item-info-font-size) - 4px); opacity: 0.7; }
+
+/* блок потребностей в выдвижном меню */
+.drawer_need { color: #fff; border-left: 4px solid #F7BB2B; padding-left: 8px; }
+.need_why { margin: -4px 0 4px; font-size: 18px; opacity: 0.8; }
+.pick_warn { color: #7a1f14; }
+.pick:hover .pick_warn { color: #ff7b6b; }

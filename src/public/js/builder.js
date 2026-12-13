@@ -28,7 +28,7 @@
     mobility:         ['close_range', 'burst_damage', 'breach', 'vertical'],
     vertical:         ['mobility', 'positioning', 'long_range'],
     healing:          ['cover', 'defense', 'sustained_damage', 'revive'],
-    revive:           ['cover', 'defense', 'healing_beam', 'control'],
+    revive:           ['cover', 'defense', 'healing', 'control'],
     defense:          ['healing', 'revive', 'area_denial', 'sustained_damage', 'cover'],
     cover:            ['sustained_damage', 'healing', 'mid_range', 'revive'],
     area_denial:      ['defense', 'control', 'sustained_damage', 'cover'],
@@ -40,10 +40,15 @@
     positioning:      ['mid_range', 'cover', 'vertical'],
     anti_stealth:     ['info', 'control'],
     anti_gadget:      ['info', 'control'],
-    healing_beam :    ['mobility','vertical', 'defense', 'mid_range', 'revive']
+    healing_beam:     ['mobility', 'vertical', 'defense', 'mid_range', 'revive']
   };
   // Роли, которые не стоит дублировать среди гаджетов (два лечилки/две зиплайны - плохо)
   const UNIQUE_ROLES = ['healing', 'revive', 'info', 'cover', 'breach', 'vertical'];
+
+  /* ───────── ЛИМИТЫ ПОДСКАЗОК ───────── */
+  const MAX_PER_NEED = 3;     // сколько вариантов показывать под каждой потребностью роли
+  const MAX_EXTRA = 4;        // сколько "прочих подходящих" добавлять после потребностей
+  const AVOID_PENALTY = 5;    // штраф предметам из списка avoid роли
 
   /* ───────── DOM ───────── */
   const $ = (s, r = document) => r.querySelector(s);
@@ -57,6 +62,7 @@
   /* ───────── СОСТОЯНИЕ ───────── */
   const state = {
     cls: null,
+    roles: [],                                   // роли выбранного класса (из roles.json)
     picks: new Array(slots.length).fill(null),  // предмет в каждом слоте
     drawerFor: null,                            // индекс слота (или 'class')
     showAll: false,
@@ -87,6 +93,37 @@
     return buildsPromise;
   }
 
+  let rolesPromise = null;
+  function loadRoles() {
+    if (!rolesPromise) rolesPromise = fetch(`${DATA_BASE}roles.json`).then(r => r.json());
+    return rolesPromise;
+  }
+
+  /* ───────── РОЛИ ─────────
+     Роль определяется по "якорям": спека или оружие (слоты 0 и 1).
+     У роли есть потребности (needs). Потребность закрыта, если в основных слотах
+     стоит любой предмет из её списка options. */
+  function activeRoles() {
+    const anchors = [state.picks[0], state.picks[1]].filter(Boolean).map(p => p.name);
+    return state.roles.filter(r => r.anchors.some(a => anchors.includes(a)));
+  }
+  function pickedNames(exceptIdx) {
+    return state.picks.filter((p, i) => p && i < MAIN_COUNT && i !== exceptIdx).map(p => p.name);
+  }
+  // статус потребностей роли; exceptIdx - слот, который сейчас меняем (его не учитываем)
+  function needStatus(role, exceptIdx) {
+    const names = pickedNames(exceptIdx);
+    return role.needs.map(n => ({ ...n, roleName: role.name, doneBy: n.options.find(o => names.includes(o)) || null }));
+  }
+  function unmetNeeds(idx) {
+    return activeRoles().flatMap(r => needStatus(r, idx)).filter(n => !n.doneBy);
+  }
+  function avoidMap() {
+    const m = {};
+    activeRoles().forEach(r => (r.avoid || []).forEach(n => { m[n] = r.name; }));
+    return m;
+  }
+
   /* ───────── ПОДБОР ПРЕДМЕТОВ ───────── */
   function pairScore(a, b) {
     let s = 0;
@@ -114,7 +151,9 @@
         if (p.cat === 'gadget' && item.tags.some(t => UNIQUE_ROLES.includes(t) && p.tags.includes(t))) score -= 2;
       }
     }
-    return { score, partners };
+    const avoidRole = avoidMap()[item.name] || null;
+    if (avoidRole) score -= AVOID_PENALTY;
+    return { score, partners, avoidRole };
   }
 
   function isUsed(item, slotIdx) {
@@ -165,19 +204,21 @@
       </button>`).join('');
   }
 
-  function itemCard(item, idx, info) {
+  function itemCard(item, info) {
     const used = info.used;
-    const why = info.partners && info.partners.length
-      ? `<span class="pick_why">Works with: ${esc(info.partners.join(', '))}</span>` : '';
-    const lock = item.unlock ? `<span class="pick_badge">${esc(item.unlock)}</span>` : '';
+    let note = '';
+    if (info.avoidRole) note = `<span class="pick_why pick_warn">Usually skipped in the ${esc(info.avoidRole)} role</span>`;
+    else if (info.partners && info.partners.length) note = `<span class="pick_why">Works with: ${esc(info.partners.join(', '))}</span>`;
+    const badges = (item.unlock ? `<span class="pick_badge">${esc(item.unlock)}</span>` : '')
+                 + (info.badge ? `<span class="pick_badge pick_core">${esc(info.badge)}</span>` : '');
     return `
       <button type="button" class="pick ${used ? 'is_used' : ''}" data-name="${esc(item.name)}" data-cat="${item.cat}" ${used ? 'disabled' : ''}>
         <img src="${esc(item.image)}" alt="" loading="lazy">
         <span class="pick_text">
-          <span class="pick_name">${esc(item.name)} ${lock}</span>
+          <span class="pick_name">${esc(item.name)} ${badges}</span>
           <span class="pick_type">${esc(item.type || '')}${used ? ' · already in build' : ''}</span>
           <span class="pick_tags">${item.tags.map(t => `<i>${esc(tagLabel(t))}</i>`).join('')}</span>
-          ${why}
+          ${note}
         </span>
       </button>`;
   }
@@ -195,32 +236,62 @@
       type,
       items: (data[TYPE_KEY[type]] || []).map(it => ({ it, ...evaluate(it, idx), used: isUsed(it, idx) }))
     }));
-    const all = groups.flatMap(g => g.items).filter(x => !x.used);
-    const top = all.reduce((m, x) => Math.max(m, x.score), 0);
     const base = basePicks(idx);
+
+    // роль работает только для основных гаджетов
+    const roles = slotType === 'gadget' ? activeRoles() : [];
+    const roleMode = roles.length > 0;
+    const needs = roleMode ? unmetNeeds(idx) : [];
+    const shown = new Set();                 // что уже показали в блоках потребностей
+    let html = '';
+
+    // 1) блоки потребностей роли
+    const allFlat = groups.flatMap(g => g.items);
+    for (const n of needs) {
+      const opts = n.options
+        .map(name => allFlat.find(x => x.it.name === name))
+        .filter(x => x && !x.used && !shown.has(x.it.name))
+        .slice(0, MAX_PER_NEED);
+      if (!opts.length) continue;           // потребность закрывается спекой/оружием - в меню гаджетов её нет
+      html += `<h3 class="drawer_group drawer_need">Needed: ${esc(n.label)}</h3><p class="need_why">${esc(n.why)}</p>`;
+      html += opts.map(x => { shown.add(x.it.name); return itemCard(x.it, { used: false, badge: 'Needed', partners: [], avoidRole: x.avoidRole }); }).join('');
+    }
+
+    // 2) остальные предметы
+    const rest = allFlat.filter(x => !x.used && !shown.has(x.it.name));
+    const top = rest.reduce((m, x) => Math.max(m, x.score), 0);
     const canFilter = base.length > 0 && top > 0;
     const threshold = Math.max(1, top * 0.34);
     const isRec = (x) => !canFilter || x.score >= threshold;
 
-    dMeta.textContent = base.length
-      ? `Based on: ${base.map(p => p.name).join(', ')}`
-      : 'Nothing selected yet - showing everything. Pick a weapon or specialization first for tailored suggestions.';
-
-    let html = '';
     for (const g of groups) {
-      const sorted = [...g.items].sort((a, b) => b.score - a.score || a.it.name.localeCompare(b.it.name));
-      const rec = sorted.filter(isRec);
-      const rest = sorted.filter(x => !isRec(x));
-      const list = state.showAll ? sorted : rec;
+      const sorted = g.items
+        .filter(x => !shown.has(x.it.name))
+        .sort((a, b) => b.score - a.score || a.it.name.localeCompare(b.it.name));
+      let list;
+      if (state.showAll) list = sorted;
+      else if (roleMode) list = sorted.filter(x => x.score > 0 && !x.avoidRole && !x.used).slice(0, MAX_EXTRA);
+      else list = sorted.filter(isRec);
       if (!list.length) continue;
-      html += `<h3 class="drawer_group">${GROUP_TITLE[g.type]}${canFilter && !state.showAll ? ' · recommended' : ''}</h3>`;
-      html += list.map(x => itemCard(x.it, idx, { used: x.used, partners: isRec(x) && canFilter ? x.partners : [] })).join('');
-      if (!state.showAll && rest.length === 0 && canFilter === false) { /* ничего */ }
+      const heading = roleMode ? (state.showAll ? 'All gadgets' : 'Also works')
+                               : `${GROUP_TITLE[g.type]}${canFilter && !state.showAll ? ' · recommended' : ''}`;
+      html += `<h3 class="drawer_group">${heading}</h3>`;
+      html += list.map(x => itemCard(x.it, { used: x.used, partners: x.partners, avoidRole: x.avoidRole })).join('');
     }
-    if (!html) html = '<p class="drawer_empty">No matching items. Try “Show all items”.</p>';
+    if (!html) html = '<p class="drawer_empty">Nothing else is needed for your role. Use “Show all items” for more options.</p>';
     dBody.innerHTML = html;
 
-    dToggle.hidden = !canFilter;
+    // подпись сверху
+    if (roleMode) {
+      const left = needs.map(n => n.label);
+      dMeta.textContent = `Role: ${roles.map(r => r.name).join(' + ')}` + (left.length ? ` · still needed: ${left.join(', ')}` : ' · all needs covered');
+    } else if (base.length) {
+      dMeta.textContent = `Based on: ${base.map(p => p.name).join(', ')}`;
+    } else {
+      dMeta.textContent = 'Nothing selected yet - showing everything. Pick a specialization or weapon first for tailored suggestions.';
+    }
+
+    dToggle.hidden = !(canFilter || roleMode);
     dToggle.textContent = state.showAll ? 'Show recommended only' : 'Show all items';
     dClear.hidden = !state.picks[idx];
   }
@@ -234,6 +305,27 @@
     btn.classList.add('is_filled');
   }
 
+  function renderChecklist() {
+    const box = $('#build_check');
+    if (!state.cls) { box.hidden = true; box.innerHTML = ''; return; }
+    box.hidden = false;
+    const roles = activeRoles();
+    if (!roles.length) {
+      box.innerHTML = '<h2 class="check_title">Build check</h2><p class="check_hint">Pick a specialization or a weapon - we will work out your role and tell you what the build needs.</p>';
+      return;
+    }
+    box.innerHTML = '<h2 class="check_title">Build check</h2>' + roles.map(r => `
+      <div class="check_role">
+        <h3 class="check_role_name">${esc(r.name)}</h3>
+        <p class="check_summary">${esc(r.summary)}</p>
+        <ul class="check_list">
+          ${needStatus(r, -1).map(n => n.doneBy
+            ? `<li class="ok"><b>✔ ${esc(n.label)}</b> <span>${esc(n.doneBy)}</span></li>`
+            : `<li class="miss"><b>✖ ${esc(n.label)}</b> <span>try ${esc(n.options.slice(0, 3).join(', '))}</span><small>${esc(n.why)}</small></li>`).join('')}
+        </ul>
+      </div>`).join('');
+  }
+
   function renderClassSlot() {
     if (state.cls) { classBtn.textContent = CLASSES[state.cls].label; classBtn.classList.add('is_filled'); }
     else { classBtn.textContent = classBtn.dataset.label; classBtn.classList.remove('is_filled'); }
@@ -242,22 +334,27 @@
   function setPick(i, item) {
     state.picks[i] = item;
     renderSlot(i);
+    renderChecklist();
   }
 
   async function setClass(cls) {
     state.cls = cls;
     state.picks.fill(null);
+    state.roles = (await loadRoles())[cls] || [];
     slots.forEach((_, i) => renderSlot(i));
     renderClassSlot();
+    renderChecklist();
     slots.forEach(b => { b.disabled = false; });
     await renderStarterBuilds();
   }
 
   function resetAll() {
     state.cls = null;
+    state.roles = [];
     state.picks.fill(null);
     slots.forEach((b, i) => { renderSlot(i); b.disabled = true; });
     renderClassSlot();
+    renderChecklist();
     starterTitle.textContent = 'Starter builds';
     starterHint.hidden = false;
     starterList.innerHTML = '';
@@ -305,6 +402,7 @@
     state.picks[1] = find('weapon', b.weapon);
     b.gadgets.slice(0, 3).forEach((g, k) => { state.picks[2 + k] = find('gadget', g); });
     slots.forEach((_, i) => renderSlot(i));
+    renderChecklist();
     $('.build').scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 

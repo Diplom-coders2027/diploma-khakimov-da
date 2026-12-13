@@ -7,7 +7,7 @@ const PORT = 5000
 app.set('view engine', 'ejs')
 app.use(express.urlencoded({extended: false}))
 app.use(express.static(path.join(__dirname, 'public')))
-// Делаем JSON из корневой папки data доступными браузерному builder.js.
+
 app.use('/data', express.static(path.join(__dirname, 'data')))
 
 app.get('/', (req,res) => {
@@ -28,7 +28,7 @@ function collectItems(classes) {
 
 app.get('/loadout/:item', async (req, res, next) => {
      try {
-      const slug = req.params.item;                 // '/sonar-grenade' → 'sonar-grenade'
+      const slug = req.params.item;               
 
       const { light, medium, heavy } = await loadMany(['light', 'medium', 'heavy']);
       const all = collectItems([light, medium, heavy]);
