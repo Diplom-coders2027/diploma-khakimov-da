@@ -40,7 +40,7 @@
     positioning:      ['mid_range', 'cover', 'vertical'],
     anti_stealth:     ['info', 'control'],
     anti_gadget:      ['info', 'control'],
-    // узкие теги (см. tags_extra.json)
+    // узкие теги (прописаны прямо в light.json и т.д.)
     melee_dive:       ['survive_close', 'escape', 'decoy', 'reposition'],   // ближний бой: нужна живучесть
     backstab:         ['stealth', 'decoy', 'escape', 'reposition'],        // урон со спины: нужно подойти и уйти
     decoy:            ['stealth', 'melee_dive', 'backstab'],
@@ -80,32 +80,16 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const tagLabel = (t) => t.replace(/_/g, ' ');
 
-  // дополнительные узкие теги (необязательный файл: если его нет - просто пропускаем)
-  let extraTagsPromise = null;
-  function loadExtraTags() {
-    if (!extraTagsPromise) {
-      extraTagsPromise = fetch(`${DATA_BASE}tags_extra.json`)
-        .then(r => (r.ok ? r.json() : {}))
-        .catch(() => ({}));
-    }
-    return extraTagsPromise;
-  }
-
   function loadClass(cls) {
     if (!dataCache[cls]) {
-      dataCache[cls] = Promise.all([
-        fetch(`${DATA_BASE}${cls}.json`).then(r => { if (!r.ok) throw new Error(`${cls}.json: ${r.status}`); return r.json(); }),
-        loadExtraTags()
-      ]).then(([d, extra]) => {
-        const add = extra[cls] || {};
-        for (const type of Object.keys(TYPE_KEY)) {
-          (d[TYPE_KEY[type]] || []).forEach(it => {
-            it.cat = type;
-            it.tags = [...new Set([...(it.tags || []), ...(add[it.name] || [])])];   // старые теги + узкие
-          });
-        }
-        return d;
-      });
+      dataCache[cls] = fetch(`${DATA_BASE}${cls}.json`)
+        .then(r => { if (!r.ok) throw new Error(`${cls}.json: ${r.status}`); return r.json(); })
+        .then(d => {
+          for (const type of Object.keys(TYPE_KEY)) {
+            (d[TYPE_KEY[type]] || []).forEach(it => { it.cat = type; it.tags = it.tags || []; });
+          }
+          return d;
+        });
     }
     return dataCache[cls];
   }

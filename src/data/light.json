@@ -64,7 +64,9 @@
       "tags": [
         "melee",
         "burst_damage",
-        "stealth"
+        "stealth",
+        "backstab",
+        "melee_dive"
       ]
     },
     {
@@ -221,7 +223,8 @@
       },
       "tags": [
         "melee",
-        "burst_damage"
+        "burst_damage",
+        "melee_dive"
       ]
     },
     {
@@ -243,7 +246,8 @@
       "tags": [
         "burst_damage",
         "mid_range",
-        "stealth"
+        "stealth",
+        "backstab"
       ]
     },
     {
@@ -329,7 +333,9 @@
       },
       "tags": [
         "mobility",
-        "control"
+        "control",
+        "escape",
+        "reposition"
       ]
     },
     {
@@ -390,7 +396,9 @@
         "max_range": "6.5m"
       },
       "tags": [
-        "stealth"
+        "stealth",
+        "decoy",
+        "survive_close"
       ]
     },
     {
@@ -452,7 +460,10 @@
         "max_range": "Marking an Object - 15m Swap with Object - 50m"
       },
       "tags": [
-        "mobility"
+        "mobility",
+        "escape",
+        "survive_close",
+        "reposition"
       ]
     },
     {
@@ -467,7 +478,9 @@
         "radius": "4m"
       },
       "tags": [
-        "stealth"
+        "stealth",
+        "escape",
+        "survive_close"
       ]
     },
     {
