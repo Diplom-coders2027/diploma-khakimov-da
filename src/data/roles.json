@@ -1,0 +1,437 @@
+{
+  "light": [
+    {
+      "id": "light-basics",
+      "basics": true,
+      "name": "Light basics",
+      "summary": "A thorn in the enemy's side: huge burst damage for a short time, but very little health - so movement and escape tools are essential.",
+      "anchors": [
+        "*"
+      ],
+      "needs": [
+        {
+          "id": "escape",
+          "label": "A way to survive the fight",
+          "why": "Lights have the least health. Translocator is the most popular choice; Vanishing Bomb and Gateway also get you out (or let you sneak in).",
+          "options": [
+            "Translocator",
+            "Vanishing Bomb",
+            "Gateway"
+          ]
+        }
+      ],
+      "reserve": [
+        "Frag Grenade",
+        "Pyro Grenade",
+        "Goo Grenade",
+        "Sonar Grenade",
+        "Gas Grenade",
+        "Mimic Device",
+        "Infuser",
+        "Vanishing Bomb"
+      ]
+    },
+    {
+      "id": "spotter",
+      "name": "Spotter",
+      "summary": "Reveals enemies and their gadgets for the team.",
+      "anchors": [
+        "True Sight"
+      ],
+      "extras": [
+        {
+          "label": "Third gadget",
+          "why": "Smoke covers your retreat, Sonar helps the team find targets.",
+          "options": [
+            "Smoke Grenade",
+            "Sonar Grenade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dasher",
+      "name": "Dasher",
+      "summary": "Hit, dash away, disappear.",
+      "anchors": [
+        "Evasive Dash"
+      ],
+      "extras": [
+        {
+          "label": "Damage grenade",
+          "why": "A grenade adds burst damage to a hit-and-run style.",
+          "options": [
+            "Frag Grenade",
+            "Pyro Grenade",
+            "Smoke Grenade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melee_light",
+      "name": "Melee Light",
+      "summary": "Huge damage up close (Dagger one-shots from behind), but a Light has very little health. Every pick should help you survive in melee range.",
+      "anchors": [
+        "Dagger",
+        "Sword"
+      ],
+      "needs": [
+        {
+          "id": "survive",
+          "label": "Survive in melee range",
+          "min": 2,
+          "why": "Take at least two: Translocator and Vanishing Bomb get you in and out, Mimic Device distracts the enemy.",
+          "options": [
+            "Translocator",
+            "Vanishing Bomb",
+            "Mimic Device",
+            "Gateway"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "label": "Reset after a strike",
+          "why": "Break line of sight so you can approach again.",
+          "options": [
+            "Smoke Grenade",
+            "Goo Grenade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloak",
+      "name": "Cloak Duelist",
+      "summary": "Approach unseen, strike, leave.",
+      "anchors": [
+        "Cloaking Device"
+      ],
+      "extras": [
+        {
+          "label": "Pressure",
+          "why": "Fire or frag forces enemies out of position around your strike.",
+          "options": [
+            "Pyro Grenade",
+            "Frag Grenade"
+          ]
+        },
+        {
+          "label": "Sneak attack",
+          "why": "Vanishing Bomb lets you approach or leave unseen.",
+          "options": [
+            "Vanishing Bomb"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grappler",
+      "name": "Grappler",
+      "summary": "Fights from height and keeps moving.",
+      "anchors": [
+        "Grappling Hook"
+      ],
+      "extras": [
+        {
+          "label": "Reposition and scout",
+          "why": "More ways to move, and information to share.",
+          "options": [
+            "Gateway",
+            "Sonar Grenade",
+            "Vanishing Bomb"
+          ]
+        }
+      ]
+    }
+  ],
+  "medium": [
+    {
+      "id": "medium-basics",
+      "basics": true,
+      "name": "Medium basics",
+      "summary": "Jack of all trades: can fight, defend or support, depending on the build. Almost every Medium carries a mobility gadget.",
+      "anchors": [
+        "*"
+      ],
+      "needs": [
+        {
+          "id": "mobility",
+          "label": "Mobility for the team",
+          "why": "Gets you and your slow Heavy teammates into position fast.",
+          "options": [
+            "Jump Pad",
+            "Zipline",
+            "Hover Pad"
+          ]
+        }
+      ],
+      "reserve": [
+        "Defibrillator",
+        "Frag Grenade",
+        "Sonar Grenade",
+        "Explosive Mine",
+        "APS Turret",
+        "Data Reshaper",
+        "Goo Grenade",
+        "Pyro Grenade"
+      ]
+    },
+    {
+      "id": "medic",
+      "name": "Medic",
+      "summary": "Keeps the team alive.",
+      "anchors": [
+        "Healing Beam"
+      ],
+      "needs": [
+        {
+          "id": "revive",
+          "label": "Revive teammates",
+          "why": "Defibrillator brings a teammate back instantly - a medic without one wastes the role.",
+          "options": [
+            "Defibrillator"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "label": "Protect the point",
+          "why": "Cover the spot you heal on.",
+          "options": [
+            "Proximity Sensor",
+            "Explosive Mine",
+            "Goo Grenade"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turret",
+      "name": "Turret Anchor",
+      "summary": "Holds a position with a turret.",
+      "anchors": [
+        "Guardian Turret"
+      ],
+      "extras": [
+        {
+          "label": "Team player",
+          "why": "A Defibrillator lets the team hold the point. Playing solo? Keep it in reserve.",
+          "options": [
+            "Defibrillator"
+          ]
+        },
+        {
+          "label": "Control the flank",
+          "why": "Slow or block the way the enemy takes.",
+          "options": [
+            "Goo Grenade",
+            "Explosive Mine",
+            "Proximity Sensor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shockwave",
+      "name": "Brawler",
+      "summary": "Fights up close and breaks formations.",
+      "anchors": [
+        "Shockwave"
+      ],
+      "avoid": [
+        "Defibrillator"
+      ],
+      "extras": [
+        {
+          "label": "Control",
+          "why": "Lock one enemy down so the fight stays close.",
+          "options": [
+            "Goo Grenade",
+            "Flashbang"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dematerializer",
+      "name": "Breacher",
+      "summary": "Opens routes through walls and floors.",
+      "anchors": [
+        "Dematerializer"
+      ],
+      "extras": [
+        {
+          "label": "Team player",
+          "why": "A Defibrillator lets the team hold the point.",
+          "options": [
+            "Defibrillator"
+          ]
+        },
+        {
+          "label": "Damage grenade",
+          "why": "Punish whoever you broke in on.",
+          "options": [
+            "Pyro Grenade",
+            "Frag Grenade"
+          ]
+        }
+      ]
+    }
+  ],
+  "heavy": [
+    {
+      "id": "heavy-basics",
+      "basics": true,
+      "name": "Heavy basics",
+      "summary": "The most health in the game, strong protection tools (Dome Shield, Barricade) and heavy damage to the environment (RPG-7, Charge 'N' Slam, KS-23, Minigun).",
+      "anchors": [
+        "*"
+      ],
+      "needs": [
+        {
+          "id": "protection",
+          "label": "Protection for the team",
+          "why": "The Heavy's job is covering the team from damage: almost every Heavy brings a shield or healing.",
+          "options": [
+            "Dome Shield",
+            "Barricade",
+            "Healing Emitter"
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "label": "Hold a spot",
+          "why": "Dome Shield is for the fight itself. Barricade blocks a passage for a long time - great for defending the cashout. Many Heavies take both.",
+          "options": [
+            "Dome Shield",
+            "Barricade"
+          ]
+        },
+        {
+          "label": "Damage to the environment",
+          "why": "Heavies are the demolition class: explosives break walls, cover and shields.",
+          "options": [
+            "RPG-7",
+            "C4",
+            "Explosive Mine"
+          ]
+        }
+      ],
+      "reserve": [
+        "C4",
+        "RPG-7",
+        "Barricade",
+        "Pyro Mine",
+        "Explosive Mine",
+        "Goo Grenade",
+        "Lockbolt"
+      ]
+    },
+    {
+      "id": "shield_tank",
+      "name": "Shield Tank",
+      "summary": "The wall the team pushes behind.",
+      "anchors": [
+        "Mesh Shield"
+      ],
+      "extras": [
+        {
+          "label": "Sustain",
+          "why": "Heal while you push.",
+          "options": [
+            "Healing Emitter"
+          ]
+        },
+        {
+          "label": "Control",
+          "why": "Pin targets so the team can shoot them.",
+          "options": [
+            "Lockbolt",
+            "Goo Grenade",
+            "Flashbang"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "demolition",
+      "name": "Demolition",
+      "summary": "Breaks open the area and everyone in it.",
+      "anchors": [
+        "Charge 'N' Slam"
+      ],
+      "extras": [
+        {
+          "label": "Explosives",
+          "why": "RPG-7 breaks cover and shields. C4 is a popular reserve pick for tight spots.",
+          "options": [
+            "RPG-7",
+            "C4",
+            "Explosive Mine"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winch",
+      "name": "Winch Claw Heavy",
+      "summary": "Pulls targets into the fight.",
+      "anchors": [
+        "Winch Claw"
+      ],
+      "extras": [
+        {
+          "label": "Finish the pulled target",
+          "why": "Explosives finish what the pull sets up.",
+          "options": [
+            "RPG-7",
+            "C4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melee",
+      "name": "Melee Heavy",
+      "summary": "Walks into the fight and hits very hard up close.",
+      "anchors": [
+        "Sledgehammer",
+        "Spear"
+      ],
+      "extras": [
+        {
+          "label": "Close the gap",
+          "why": "Slow melee needs control to reach and pin the target.",
+          "options": [
+            "Goo Grenade",
+            "Flashbang",
+            "Lockbolt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "name": "Fire Controller",
+      "summary": "Fire and goo decide where the enemy can stand.",
+      "anchors": [
+        "Flamethrower",
+        "Goo Gun"
+      ],
+      "extras": [
+        {
+          "label": "Area denial",
+          "why": "Zone the enemy out of the cashout area.",
+          "options": [
+            "Pyro Mine",
+            "Pyro Grenade",
+            "Gas Grenade"
+          ]
+        }
+      ]
+    }
+  ]
+}

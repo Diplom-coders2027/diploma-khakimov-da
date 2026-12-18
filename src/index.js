@@ -6,7 +6,9 @@ const PORT = 5000
 
 app.set('view engine', 'ejs')
 app.use(express.urlencoded({extended: false}))
-app.use(express.static('public'))
+app.use(express.static(path.join(__dirname, 'public')))
+
+app.use('/data', express.static(path.join(__dirname, 'data')))
 
 app.get('/', (req,res) => {
     res.render('index')
@@ -26,7 +28,7 @@ function collectItems(classes) {
 
 app.get('/loadout/:item', async (req, res, next) => {
      try {
-      const slug = req.params.item;                 // '/sonar-grenade' → 'sonar-grenade'
+      const slug = req.params.item;               
 
       const { light, medium, heavy } = await loadMany(['light', 'medium', 'heavy']);
       const all = collectItems([light, medium, heavy]);
