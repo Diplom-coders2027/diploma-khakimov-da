@@ -4,24 +4,98 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/item-page.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Saira:wght@400;700&family=Saira+Extra+Condensed:wght@400;700&display=swap" rel="stylesheet">
     <script src="/js/script.js" defer></script>
-    <title>Document</title>
+    <title><%= name %> | THE FINALS</title>
 </head>
 <body class="infopage">
     <%- include('blocks/header') -%>
+
+    <%
+        /* Необязательные поля: если маршрут их не передал, блок просто не рисуется */
+        const has = (k) => typeof locals[k] !== 'undefined' && locals[k] !== null && locals[k] !== '';
+
+        /* Группы статов: ключи берутся из твоих JSON. Всё, чего нет в списках, уйдёт в "Other" */
+        const GROUPS = [
+            { title: 'Damage',               keys: ['body', 'head', 'multiplier', 'damage', 'primary_attack', 'alt_attack', 'alt_fire_body', 'alt_fire_head', 'environmental', 'environment_dmg', 'environmental_alt_fire'] },
+            { title: 'Range & Area',         keys: ['min_range', 'max_range', 'lunge_distance', 'precision_zone', 'radius', 'damage_radius'] },
+            { title: 'Handling',             keys: ['rpm', 'magazine', 'ammo', 'empty_reload', 'tactical_reload', 'cooldown', 'duration', 'priming_time', 'activation_costs'] },
+            { title: 'Durability & Support', keys: ['health', 'healing', 'max_deployed'] }
+        ];
+        const known = new Set(GROUPS.flatMap(g => g.keys));
+        const groups = GROUPS
+            .map(g => ({ title: g.title, rows: g.keys.filter(k => k in stats).map(k => [k, stats[k]]) }))
+            .concat([{ title: 'Other', rows: Object.entries(stats).filter(([k]) => !known.has(k)) }])
+            .filter(g => g.rows.length);
+
+        /* "36 (1.5×)" -> крупно "36" и мелко "1.5×" */
+        const fmt = (v) => {
+            const s = String(v);
+            const m = s.match(/^(.*?)\s*\((.+)\)\s*$/);
+            return m ? { main: m[1], note: m[2] } : { main: s, note: '' };
+        };
+
+        /* Картинка в JSON маленькая (100px). Пробуем взять крупнее, а если не вышло - вернёмся к исходной */
+        const bigImage = has('image') ? String(image).replace(/\/\d+px-/, '/480px-') : '';
+        let n = 0;
+    %>
+
     <main class="item_page">
-        <h1 class="itemlabel"><%= name %></h1>
-        <ul class="block_info">
-            <% Object.entries(stats).forEach(([key, value]) => { %>
-                <li class="item">
-                    <span class="stat_name"><%= prettify(key)%></span>
-                    <span class="stat_value"><%= value %></span>
-                </li>
+        <a class="back_link" href="/loadout" onclick="if (history.length > 1) { history.back(); return false; }">&larr; Back</a>
+
+        <section class="item_hero">
+            <div class="item_watermark" aria-hidden="true"><%= name %></div>
+
+            <div class="item_hero_art">
+                <% if (has('image')) { %>
+                    <img class="hero_img" src="<%= bigImage %>" alt="<%= name %>"
+                         onerror="this.onerror=null;this.src='<%= image %>'">
+                <% } else { %>
+                    <span class="hero_letter" aria-hidden="true"><%= String(name).charAt(0) %></span>
+                <% } %>
+            </div>
+
+            <div class="item_hero_info">
+                <% if (has('type')) { %><span class="item_type"><%= type %></span><% } %>
+                <h1 class="itemlabel"><%= name %></h1>
+                <% if (has('description')) { %><p class="item_desc"><%= description %></p><% } %>
+
+                <% if (has('tags') && tags.length) { %>
+                    <ul class="item_tags">
+                        <% tags.forEach(t => { %><li><%= String(t).replace(/_/g, ' ') %></li><% }) %>
+                    </ul>
+                <% } %>
+
+                <div class="item_actions">
+                    <% if (has('unlock')) { %><span class="item_unlock"><%= unlock %></span><% } %>
+                    <% if (has('link')) { %><a class="item_wiki" href="<%= link %>" target="_blank" rel="noopener">Open wiki &rarr;</a><% } %>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats_section">
+            <h2 class="stats_title">Stats</h2>
+
+            <% groups.forEach(g => { %>
+                <div class="stat_group">
+                    <h3 class="stat_group_title"><%= g.title %></h3>
+                    <ul class="block_info">
+                        <% g.rows.forEach(([key, value]) => { const f = fmt(value); %>
+                            <li class="item" style="--i: <%= n++ %>">
+                                <span class="stat_name"><%= prettify(key) %></span>
+                                <span class="stat_value<%= f.main.length > 8 ? ' is_long' : '' %>"><%
+                                    f.main.split('｜').forEach((part, i) => {
+                                        if (i) { %><i class="stat_sep">/</i><% } %><span class="stat_part"><%= part %></span><%
+                                    }) %><% if (f.note) { %><small class="stat_note"><%= f.note %></small><% } %></span>
+                            </li>
+                        <% }) %>
+                    </ul>
+                </div>
             <% }) %>
-        </ul>
+        </section>
     </main>
 </body>
 </html>
