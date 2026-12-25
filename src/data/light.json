@@ -98,7 +98,6 @@
       "image": "https://www.thefinals.wiki/w/images/thumb/c/c3/M11_Rank_1.png/100px-M11_Rank_1.png.webp",
       "description": "Fast-firing, fully automatic machine pistol",
       "type": "SMG",
-      "unlock": "Duelist",
       "stats": {
         "body": 16,
         "head": "24 (1.5×)",
@@ -343,7 +342,6 @@
       "link": "https://www.thefinals.wiki/wiki/Glitch_Grenade",
       "image": "https://www.thefinals.wiki/w/images/thumb/b/b5/Glitch_Grenade_Rank_1.png/100px-Glitch_Grenade_Rank_1.png.webp",
       "type": "Offensive",
-      "unlock": "Duelist",
       "stats": {
         "cooldown": "25s",
         "ammo": 2,
@@ -617,7 +615,6 @@
       "link": "https://www.thefinals.wiki/wiki/Evasive_Dash",
       "image": "https://www.thefinals.wiki/w/images/thumb/4/42/Evasive_Dash_Rank_1.png/100px-Evasive_Dash_Rank_1.png.webp",
       "type": "Specialization",
-      "unlock": "Duelist",
       "stats": {
         "cooldown": "5s",
         "ammo": 2

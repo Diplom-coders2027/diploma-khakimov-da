@@ -211,9 +211,7 @@
   color: #fff;
   background: #1D1A20;
   border-radius: 12px;
-  opacity: 0;
-  transform: translateY(14px);
-  animation: rise 0.5s ease forwards;
+  animation: rise 0.5s ease backwards;          /* backwards: стили анимации действуют только до старта, потом работает обычный hover */
   animation-delay: calc(var(--i, 0) * 40ms);
   transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
@@ -253,11 +251,11 @@
 .stat_sep { margin: 0 8px; font-style: normal; opacity: 0.35; }
 
 /* ---------- АНИМАЦИИ ---------- */
-@keyframes rise  { to { opacity: 1; transform: translateY(0); } }
+@keyframes rise  { from { opacity: 0; transform: translateY(14px); } }
 @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .item { animation: none; opacity: 1; transform: none; }
+  .item { animation: none; }
   .hero_img { animation: none; }
 }
 

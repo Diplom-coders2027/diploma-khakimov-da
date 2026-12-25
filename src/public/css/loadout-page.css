@@ -1,0 +1,231 @@
+/* ============================================================
+   СТРАНИЦА СО СПИСКОМ ПРЕДМЕТОВ (LOADOUT)
+   В main.css УДАЛИ два старых раздела целиком:
+     "КОЛОНКИ С ПРЕДМЕТАМИ(LOADOUT)"  (.class_weapons, .class_weapons li,
+                                       .class_weapons a, .class_weapons img,
+                                       .weapon_name, .class_weapons li:hover)
+     "НАЗВАНИЯ КЛАССОВ"               (.class_label)
+   и вставь вместо них весь этот файл.
+   ============================================================ */
+
+.loadout_page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px var(--header-pad-x) 90px;
+}
+
+/* ---------- ШАПКА СТРАНИЦЫ ---------- */
+.loadout_head { text-align: center; }
+.loadout_kicker {
+  display: block;
+  font-size: var(--item-info-font-size);
+  letter-spacing: 8px;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+.loadout_title {
+  margin: 0;
+  font-size: var(--main-title-size);
+  font-style: italic;
+  line-height: 0.95;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.loadout_title::after {
+  content: "";
+  display: block;
+  width: 140px;
+  height: 10px;
+  margin: 12px auto 0;
+  background: #1D1A20;
+  transform: skewX(-20deg);
+}
+
+/* быстрые ссылки на классы */
+.class_nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 26px;
+}
+.class_nav a {
+  padding: 4px 22px;
+  font-size: calc(var(--item-info-font-size) + 2px);
+  font-style: italic;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #F7BB2B;
+  background: #1D1A20;
+  border: 2px solid #1D1A20;
+  border-radius: 10px;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.25s ease;
+}
+.class_nav a:hover { background: transparent; color: #1D1A20; transform: translateY(-3px); }
+
+/* ---------- БЛОК КЛАССА ---------- */
+.class_block {
+  margin-top: 56px;
+  scroll-margin-top: 110px;       /* чтобы липкая шапка не закрывала заголовок при переходе по ссылке */
+}
+.class_label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 20px;
+  font-size: var(--class-label-size);
+  font-style: italic;
+  line-height: 1;
+  text-align: left;
+  text-transform: uppercase;
+}
+.class_label::before {
+  content: "";
+  width: 14px;
+  height: 0.85em;
+  background: #1D1A20;
+  transform: skewX(-20deg);
+}
+.class_label::after {
+  content: "";
+  flex: 1;
+  height: 4px;
+  background: rgba(29, 26, 32, 0.18);
+}
+.class_count {
+  order: 1;                         /* между названием и линией */
+  padding: 2px 12px;
+  font-size: 0.42em;
+  font-style: normal;
+  color: #F7BB2B;
+  background: #1D1A20;
+  border-radius: 6px;
+}
+.class_label::after { order: 2; }
+
+/* ---------- СЕТКА И КАРТОЧКИ ---------- */
+.class_weapons {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(calc(var(--grid-width) + 90px), 1fr));
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.weapon {
+  position: relative;
+  color: #fff;
+  background: #C58C07;
+  border-radius: 14px;
+  animation: pop 0.5s ease backwards;            /* backwards: после старта работает обычный hover */
+  animation-delay: calc(var(--i, 0) * 60ms);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.3s ease, color 0.3s ease;
+}
+.weapon a {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: calc(var(--img-h) + 24px);
+  padding: 0 18px 0 0;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 14px;
+}
+
+/* панель с картинкой и срезанным краем */
+.weapon_art {
+  flex: 0 0 calc(var(--img-h) + 20px);
+  align-self: stretch;
+  display: grid;
+  place-items: center;
+  padding-right: 12px;
+  background: rgba(0, 0, 0, 0.2);
+  clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);
+  transition: background 0.3s ease;
+}
+.weapon img {
+  width: calc(var(--img-h) - 8px);
+  height: calc(var(--img-h) - 8px);
+  border-radius: 5px;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 0 rgba(0, 0, 0, 0.28));
+  transition: transform 0.3s ease;
+}
+
+.weapon_text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 10px 0;
+}
+.weapon_name {
+  font-size: calc(var(--weapon-name-size) + 2px);
+  font-style: italic;
+  font-weight: bold;
+  line-height: 1;
+  text-align: left;
+  text-transform: uppercase;
+  overflow-wrap: break-word;       /* переносим по словам; посреди слова рвём, только если оно вообще не помещается */
+  hyphens: none;
+}
+.weapon_name.is_long { font-size: calc(var(--weapon-name-size) - 1px); }   /* длинные слова (Dematerializer, Shockwave) чуть мельче */
+.weapon_meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.weapon_type {
+  font-size: calc(var(--weapon-name-size) - 5px);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.85;
+}
+.weapon_unlock {
+  padding: 0 8px;
+  font-size: calc(var(--weapon-name-size) - 7px);
+  text-transform: uppercase;
+  color: #1D1A20;
+  background: #fff;
+  border-radius: 5px;
+}
+
+.weapon_arrow {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  font-size: 30px;
+  line-height: 1;
+  opacity: 0;
+  transform: translate(-10px, -50%);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* ---------- НАВЕДЕНИЕ ---------- */
+.weapon:hover,
+.weapon:focus-within {
+  color: #F7BB2B;
+  background: #1D1A20;
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 #C58C07;
+}
+.weapon:hover .weapon_art,
+.weapon:focus-within .weapon_art { background: rgba(247, 187, 43, 0.14); }
+.weapon:hover img,
+.weapon:focus-within img { transform: scale(1.1) rotate(-4deg); }
+.weapon:hover .weapon_arrow,
+.weapon:focus-within .weapon_arrow { opacity: 1; transform: translate(0, -50%); }
+.weapon a:focus-visible { outline: 3px solid #F7BB2B; outline-offset: -3px; }
+
+@keyframes pop { from { opacity: 0; transform: translateY(16px) scale(0.97); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .weapon { animation: none; }
+  .weapon img, .weapon_arrow, .class_nav a { transition: none; }
+}
+
+/* ---------- ТЕЛЕФОН ---------- */
+@media (max-width: 600px) {
+  .class_weapons { grid-template-columns: 1fr; }
+  .loadout_title { font-size: clamp(40px, 13vw, 70px); }
+}

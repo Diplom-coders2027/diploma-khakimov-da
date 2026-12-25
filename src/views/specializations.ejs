@@ -4,50 +4,79 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/css/main.css">
+    <link rel="stylesheet" href="/css/loadout-page.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Saira:wght@400;700&family=Saira+Extra+Condensed:wght@400;700&display=swap" rel="stylesheet">
     <script src="/js/script.js" defer></script>
-    <title>Document</title>
+    <title>Loadout | THE FINALS</title>
 </head>
 <body>
     <%- include('blocks/header') -%>
-    
-    <h2 class="class_label"><%= light.class %></h2>
-    <ul class="class_weapons">
-        <% light.specializations.forEach(w => { %>
-            <li class="weapon">
-                <a href="loadout/<%= slugify(w.name)%>">
-                    <img src="<%= w.image %>" alt="<%= w.name %>">
-                    <span class="weapon_name"><%= w.name %></span>
-                </a>
-            </li>
-        <% }) %>
-    </ul>
 
-    <h2 class="class_label"><%= heavy.class %></h2>
-    <ul class="class_weapons">
-        <% heavy.specializations.forEach(w => { %>
-            <li class="weapon">
-                <a href="loadout/<%= slugify(w.name)%>">
-                    <img src="<%= w.image %>" alt="<%=w.name%>">
-                    <span class="weapon_name"><%= w.name %></span>
-                </a>
-            </li>
-        <% }) %>
-    </ul>
+    <%
+        /* ┌──────────────────────────────────────────────────────────┐
+           │  МЕНЯЙ ТОЛЬКО ЭТО СЛОВО:                                 │
+           │  'specializations'  |  'weapons'  |  'gadgets'           │
+           └──────────────────────────────────────────────────────────┘ */
+        const KIND = 'specializations';
 
-    <h2 class="class_label"><%= medium.class %></h2>
-    <ul class="class_weapons">
-        <% medium.specializations.forEach(w => { %>
-            <li class="weapon">
-                <a href="loadout/<%= slugify(w.name)%>">
-                    <img src="<%= w.image %>" alt="<%=w.name%>">
-                    <span class="weapon_name"><%= w.name %></span>
-                </a>
-            </li>
-        <% }) %>
-    </ul>
+        const TITLES  = { specializations: 'Specializations', weapons: 'Weapons', gadgets: 'Gadgets' };
+        const classes = [light, heavy, medium];     // порядок блоков на странице (переменные приходят с сервера)
 
+        /* Только классы, у которых есть предметы этого вида */
+        const sections = classes
+            .map(c => ({ name: c.class, id: String(c.class).toLowerCase(), items: c[KIND] || [] }))
+            .filter(s => s.items.length);
+
+        /* Картинки в JSON маленькие (100px): просим покрупнее, а если не выйдет - вернёмся к исходной */
+        const bigger = (src) => String(src).replace(/\/\d+px-/, '/240px-');
+    %>
+
+    <main class="loadout_page">
+        <div class="loadout_head">
+            <span class="loadout_kicker">Loadout</span>
+            <h1 class="loadout_title"><%= TITLES[KIND] %></h1>
+
+            <nav class="class_nav" aria-label="Classes">
+                <% sections.forEach(s => { %>
+                    <a href="#<%= s.id %>"><%= s.name %></a>
+                <% }) %>
+            </nav>
+        </div>
+
+        <% sections.forEach(s => { %>
+            <section class="class_block" id="<%= s.id %>">
+                <h2 class="class_label">
+                    <%= s.name %>
+                    <span class="class_count"><%= s.items.length %></span>
+                </h2>
+
+                <ul class="class_weapons">
+                    <% s.items.forEach((w, i) => { %>
+                        <li class="weapon" style="--i: <%= i %>">
+                            <a href="/loadout/<%= slugify(w.name) %>">
+                                <span class="weapon_art">
+                                    <img src="<%= bigger(w.image) %>" alt="<%= w.name %>" loading="lazy"
+                                         onerror="this.onerror=null;this.src='<%= w.image %>'">
+                                </span>
+                                <span class="weapon_text">
+                                    <span class="weapon_name<%= Math.max(...String(w.name).split(' ').map(x => x.length)) > 9 ? ' is_long' : '' %>"><%= w.name %></span>
+                                    <% const showType = w.type && String(w.type).toLowerCase() !== 'specialization'; %>
+                                    <% if (showType || w.unlock) { %>
+                                        <span class="weapon_meta">
+                                            <% if (showType) { %><span class="weapon_type"><%= w.type %></span><% } %>
+                                            <% if (w.unlock) { %><span class="weapon_unlock"><%= w.unlock %></span><% } %>
+                                        </span>
+                                    <% } %>
+                                </span>
+                                <span class="weapon_arrow" aria-hidden="true">&rarr;</span>
+                            </a>
+                        </li>
+                    <% }) %>
+                </ul>
+            </section>
+        <% }) %>
+    </main>
 </body>
 </html>
